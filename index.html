@@ -1,0 +1,1948 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Deutsch A1</title>
+<meta name="description" content="Немецкий по учебнику Einfach gut! A1.1 маленькими порциями">
+<meta name="theme-color" content="#1f7a8c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Deutsch A1">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icon-192.png">
+<style>
+:root{--bg:#f7f5f0;--card:#fff;--ink:#1d2a33;--muted:#6b7780;--line:#e4e0d8;--acc:#1f7a8c;--acc2:#e9f4f6;--good:#2a9d58;--goodbg:#e6f6ec;--soft:#c27c0e;--softbg:#fdf3e1;--der:#2b6cb0;--verb:#7048e8;--qw:#d9480f;--die:#c53030;--das:#2f855a;--shadow:0 2px 10px rgba(0,0,0,.06)}
+@media (prefers-color-scheme:dark){:root{--bg:#12171b;--card:#1c2329;--ink:#e8edf0;--muted:#97a3ab;--line:#2c353c;--acc:#2f97ab;--acc2:#1d3036;--good:#5fd08c;--goodbg:#173326;--soft:#f0b24a;--softbg:#352a17;--verb:#b197fc;--qw:#ff922b;--shadow:none}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+#app{max-width:560px;margin:0 auto;padding:max(12px,env(safe-area-inset-top)) 16px calc(24px + env(safe-area-inset-bottom));min-height:100vh}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+button:disabled{cursor:default}
+.muted{color:var(--muted);font-size:15px}.small{font-size:13px}.center{text-align:center}
+h2{font-size:22px;margin:0}h3{font-size:17px;margin:22px 0 8px}
+.home{display:flex;flex-direction:column;gap:22px;min-height:calc(100vh - 60px);justify-content:center;padding-bottom:90px}
+.brand{text-align:center;font-size:20px;color:var(--muted)}.brand b{color:var(--acc)}
+.week{text-align:center}.dots{display:flex;gap:10px;justify-content:center;margin-bottom:6px}
+.dot{width:18px;height:18px;border-radius:50%;border:2px solid var(--acc);display:inline-block}.dot.on{background:var(--acc)}
+.go{display:block;width:100%;padding:34px 20px;border-radius:28px;background:var(--acc);color:#fff;font-size:32px;font-weight:700;box-shadow:0 6px 20px rgba(31,122,140,.3)}
+.go small{display:block;font-size:16px;font-weight:400;opacity:.85;margin-top:4px}
+.go:active,.main:active,.opt:active{transform:scale(.98)}
+.bottom{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:center;gap:8px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--bg)}
+.bottom button{flex:1;max-width:170px;padding:10px 4px;border-radius:16px;background:var(--card);box-shadow:var(--shadow);font-size:22px;border:1px solid var(--line)}
+.bottom span{display:block;font-size:13px;color:var(--muted)}
+.top{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.x{width:44px;height:44px;border-radius:50%;background:var(--card);border:1px solid var(--line);font-size:18px;flex:none}
+.bar{flex:1;height:12px;background:var(--line);border-radius:8px;overflow:hidden}.bar i{display:block;height:100%;background:var(--acc);border-radius:8px;transition:width .3s}
+.combo{min-width:44px;text-align:right;font-weight:700;color:var(--soft)}
+.card{background:var(--card);border-radius:24px;padding:20px 18px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.q{margin:0 0 12px;color:var(--muted);font-size:16px}
+.label{display:inline-block;background:var(--acc2);color:var(--acc);border-radius:20px;padding:4px 12px;font-size:15px;margin-bottom:10px}
+.newtopic{font-size:15px;color:var(--acc);margin-bottom:8px}.newtopic b{display:block;font-size:22px;color:var(--ink)}
+.de{font-size:24px;font-weight:600;margin:6px 0;word-wrap:break-word}.de.big{font-size:30px}
+.ru{font-size:18px;color:var(--muted);margin:4px 0}.ru.big{font-size:20px;color:var(--ink)}
+.tr{font-size:16px;color:var(--acc);margin:2px 0}
+.pl{font-size:16px;color:var(--muted)}
+.fade{opacity:.45}
+.prompt{font-size:24px;font-weight:600;margin:8px 0 16px}
+.bignum{font-size:64px;font-weight:700;text-align:center;color:var(--acc);line-height:1.1}
+.ex{margin-top:8px;font-size:18px}
+.audio{display:flex;gap:10px;margin:10px 0}.audio button{width:56px;height:56px;border-radius:50%;background:var(--acc2);font-size:24px}
+.audio.big button:first-child{width:76px;height:76px;font-size:32px;background:var(--acc);color:#fff}
+.mini{padding:4px 10px;border-radius:12px;background:var(--acc2);font-size:15px}
+.opts{display:grid;gap:10px;margin-top:14px}.opts.row{grid-template-columns:repeat(auto-fit,minmax(90px,1fr))}.opts.row3{grid-template-columns:1fr}
+.opt{display:flex;align-items:center;gap:12px;text-align:left;padding:16px;border-radius:18px;background:var(--bg);border:2px solid var(--line);min-height:60px;font-size:19px}
+.opts.row .opt{justify-content:center;font-size:22px;font-weight:600}
+.opts.letters .opt{font-size:30px}
+.opt .k{flex:none;width:26px;height:26px;border-radius:8px;background:var(--line);font-size:14px;display:flex;align-items:center;justify-content:center;color:var(--muted);font-weight:400}
+.opts.row .opt .k{display:none}
+.opt.good{border-color:var(--good);background:var(--goodbg)}
+.opt:disabled{opacity:.75}.opt.good:disabled{opacity:1}
+.main{display:block;width:100%;margin-top:16px;padding:18px;border-radius:18px;background:var(--acc);color:#fff;font-size:20px;font-weight:600}
+.main:disabled{opacity:.4}.main.alt{background:var(--card);color:var(--acc);border:2px solid var(--acc)}
+.ghost{padding:12px 14px;border-radius:14px;border:1px solid var(--line);background:var(--bg);font-size:16px}
+.sayrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.peek{margin:8px 0;padding:8px 14px;border-radius:12px;background:var(--acc2);color:var(--acc);font-size:15px}
+.answer{min-height:64px;border-bottom:2px dashed var(--line);display:flex;flex-wrap:wrap;gap:8px;padding:10px 0;margin:12px 0}
+.tiles{display:flex;flex-wrap:wrap;gap:8px}
+.tile{padding:12px 16px;border-radius:14px;background:var(--bg);border:2px solid var(--line);font-size:20px}
+.tile.in{background:var(--acc2);border-color:var(--acc)}.tile.used{visibility:hidden}
+.gapbox{display:inline-block;min-width:70px;border-bottom:3px solid var(--acc);text-align:center;color:transparent}
+.hl{color:var(--acc)}
+.inp{width:100%;font-size:26px;padding:14px;border-radius:16px;border:2px solid var(--line);background:var(--bg);color:var(--ink);margin-top:12px}
+.fb{margin-top:14px;border-radius:22px;padding:16px 18px;border:2px solid}
+.fb.ok{background:var(--goodbg);border-color:var(--good)}.fb.soft{background:var(--softbg);border-color:var(--soft)}
+.msg{font-size:20px;font-weight:700}.fbde{font-size:20px;margin-top:6px;font-weight:600}.fbru{color:var(--muted)}
+.rule{margin-top:10px;font-size:16px;background:var(--card);border-radius:14px;padding:10px 12px}
+.heard{font-size:15px;color:var(--muted);margin:4px 0}
+.gcard{background:var(--acc2);border-radius:16px;padding:12px 14px;margin:8px 0}.cline{margin:2px 0;font-size:16px}
+.tbl{width:100%;border-collapse:collapse;margin-top:8px;font-size:16px;background:var(--card);border-radius:12px;overflow:hidden}
+.tbl th{text-align:left;padding:6px 8px;color:var(--acc);font-size:14px}.tbl td{padding:8px;border-top:1px solid var(--line)}
+.tbl.batch td{vertical-align:middle;font-size:18px}.tbl.batch .tr{font-size:14px}.tbl.batch .ru,.tbl.batch .pl{font-size:14px;margin:0}.bl{font-size:26px;color:var(--acc)}.pi{width:28px;text-align:right;opacity:.6}
+.tbl tr[data-act]{cursor:pointer}.tbl tr[data-act]:active{background:var(--acc2)}
+hr{border:0;border-top:1px solid var(--line);margin:14px 0}
+.pairs{display:grid;gap:10px}
+.dlg{display:grid;gap:10px}.bubble{background:var(--bg);border-radius:18px;padding:10px 14px}.bubble.me{background:var(--acc2);margin-left:24px}.bubble .audio{margin:0 0 4px}.bubble .audio button{width:40px;height:40px;font-size:18px}
+.reveal{margin-top:14px}
+.done{text-align:center;padding-top:40px}.done .big{font-size:60px}.score{font-size:20px;margin:6px 0 18px}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;margin:18px 0;text-align:left;font-size:16px}
+.two{display:grid;gap:10px;margin-top:20px}.two .main{margin:0}
+.page h2{flex:1}
+.topic{display:block;width:100%;text-align:left;padding:14px 16px;border-radius:16px;margin:6px 0;background:var(--card);border:1px solid var(--line);font-size:17px}
+.topic.cur{border:2px solid var(--acc)}.topic.next{color:var(--muted)}.topic.fog{color:var(--muted);opacity:.5;letter-spacing:4px;background:transparent;border-style:dashed}
+.fogh{color:var(--muted);opacity:.6}
+.exam{background:var(--acc2);border-radius:14px;padding:10px 14px;margin-bottom:8px}
+.ref{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;padding:12px 14px;border-radius:14px;background:var(--card);border:1px solid var(--line);margin:6px 0}
+.ref i{color:var(--muted);font-style:normal;font-size:15px}
+.wk{display:flex;gap:10px;align-items:flex-start;justify-content:space-between;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin:8px 0}
+.meter{height:8px;background:var(--line);border-radius:6px;margin:6px 0;overflow:hidden}.meter i{display:block;height:100%;background:var(--soft)}
+.go2{flex:none;background:var(--acc);color:#fff;padding:10px 12px}
+.set{display:flex;flex-direction:column;gap:6px;margin:14px 0;font-size:16px}
+select,input[type=date],textarea{font:inherit;font-size:17px;padding:12px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);width:100%}
+textarea{font-size:13px;margin-top:10px;word-break:break-all}
+.cv{color:var(--verb)}.cq{color:var(--qw)}
+.inter{display:flex;flex-wrap:wrap;gap:6px 4px;margin:10px 0 4px}.iw{display:flex;flex-direction:column;align-items:center;padding:4px 8px;border-radius:10px;background:var(--bg);border:1px solid var(--line);font-size:17px;line-height:1.25}.iw b{font-weight:600}.iw i{font-style:normal;font-size:13px;color:var(--muted)}.iw.on{border-color:var(--acc);background:var(--acc2)}
+.wnote{margin:6px 0;font-size:15px;background:var(--acc2);border-radius:10px;padding:8px 10px}.legend{font-size:12px;color:var(--muted);margin-top:4px}.wbw{margin-top:10px;font-size:15px;padding:8px 12px}
+.known{background:var(--acc2);border-radius:14px;padding:10px 12px}.known .audio{margin:0 0 4px}.famrow{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--line)}.famrow b{font-size:19px}.hlw{background:var(--acc2);color:inherit;border-radius:6px;padding:0 3px;outline:2px solid var(--acc)}
+.confetti{position:fixed;inset:0;pointer-events:none;z-index:9}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+/* ===== ДАННЫЕ. Einfach gut! A1.1, версия 1: уроки 1–3 =====
+   id элементов и тем НЕЛЬЗЯ менять между версиями (на них держится прогресс).
+   Переводы, подсказки произношения и простые правила написаны составителем приложения, не взяты из книги. */
+const TOPICS = [];
+const ITEMS = {};
+const P = (id, de, ru, o) => ({ k: 'P', id, de, ru, ...(o || {}) });
+const W = (id, de, ru, pl, o) => ({ k: 'W', id, de, ru, pl, ...(o || {}) });
+const G = (id, de, ans, opts, ru, tags, rule) => ({ k: 'G', id, de, ans, opts, ru, tags: tags || [], rule });
+const O = (id, de, ru, wrong, o) => ({ k: 'O', id, de, ru, wrong, tags: ['pos2'], ...(o || {}) });
+const N = (id, n, de) => ({ k: 'N', id, n, de, ru: String(n), tags: ['zahl'] });
+const L = (id, ch, say, hint, ex, exru) => ({ k: 'L', id, ch, say, hint, ex, exru, de: say, ru: ch, tags: ['buchst'] });
+const PR = (id, a, b, tag) => ({ k: 'S', id, a, b, de: a + ' / ' + b, ru: 'похожие слова', tags: [tag || 'laut'] });
+const C = (id, word, q, opts, ans, tag) => ({ k: 'C', id, de: word, q, opts, ans, ru: ans, tags: [tag] });
+const SP = (id, word) => ({ k: 'SP', id, de: word, ru: 'по буквам', tags: ['buchst'] });
+const D = (id, q, a, qru, aru, wrong) => ({ k: 'D', id, q, a, qru, aru, wrong, de: q, ru: qru });
+
+function topic(id, lesson, title, card, items) {
+  const t = { id, lesson, title, card, items: items.map(i => i.id) };
+  items.forEach(i => { i.t = id; i.lesson = lesson; ITEMS[i.id] = i; });
+  TOPICS.push(t);
+}
+
+const LESSONS = {
+  1: { title: 'Hallo! Wie geht\'s?', ru: 'Привет! Как дела?' },
+  2: { title: 'Meine Familie und ich', ru: 'Моя семья и я' },
+  3: { title: 'Im Deutschkurs', ru: 'На курсе немецкого' },
+  4: { title: 'Im Supermarkt', ru: 'В супермаркете', soon: true },
+  5: { title: 'Von morgens bis abends', ru: 'С утра до вечера', soon: true },
+  6: { title: 'Auf Wohnungssuche', ru: 'В поисках квартиры', soon: true }
+};
+
+const TAGS = {
+  endung: { n: 'Окончание глагола', r: 'ich → -e (komme), du → -st (kommst), er/sie → -t (kommt), Sie и wir → -en (kommen).' },
+  dusie: { n: 'du или Sie', r: 'du = «ты», другу. Sie = «Вы», взрослому незнакомому. С Sie глагол на -en: Sie kommen.' },
+  sein: { n: 'sein и haben', r: 'sein: ich bin, du bist, er ist, wir sind, ihr seid, Sie sind. haben: ich habe, du hast, er hat.' },
+  pos2: { n: 'Порядок слов', r: 'Глагол стоит вторым. В вопросе «да или нет» глагол первый: Kommst du …?' },
+  vokwech: { n: 'e → i / ie', r: 'Некоторые глаголы меняют букву с du и er/sie: sprechen → du sprichst, lesen → er liest.' },
+  art: { n: 'der, die или das', r: 'У каждого слова своё: der, die или das. Учи слово сразу вместе с ним.' },
+  mein: { n: 'mein или meine', r: 'Слова с der и das → mein (mein Vater). Слова с die и «много» → meine (meine Mutter, meine Kinder).' },
+  sieSie: { n: 'sie, Sie или sie', r: 'sie + ist = она. sie + sind = они. Sie с большой буквы + sind = Вы.' },
+  kein: { n: 'kein или nicht', r: 'Перед предметом говорим kein/keine: kein Buch. В остальных случаях nicht: Ich verstehe nicht.' },
+  komp: { n: 'Сложные слова', r: 'der/die/das берём от последней части: der Kurs + das Buch = das Kursbuch.' },
+  zahl: { n: 'Числа', r: '21 = einundzwanzig: сначала «один», потом «двадцать». 13 = dreizehn, а 30 = dreißig.' },
+  buchst: { n: 'Буквы на слух', r: 'Слушай название буквы: Ze = C, Ha = H, Jott = J, Vau = V, We = W.' },
+  umlaut: { n: 'Умлауты на слух', r: 'ä — почти «э». ö — губы трубочкой и «э». ü — губы трубочкой и «и».' },
+  laenge: { n: 'Долгий или краткий звук', r: 'Перед одной буквой-согласной или h звук долгий (Sohn). Перед двумя — краткий (Sonne).' },
+  laut: { n: 'Похожие звуки', r: 'z = «ц», s перед гласной = «з», sch = «ш», ß = «с».' },
+  betonung: { n: 'Ударение', r: 'В сложном слове ударение обычно на первой части: KURSbuch.' },
+  silben: { n: 'Слоги', r: 'Сколько гласных звуков, столько слогов: Hal-lo = 2.' }
+};
+
+/* ---------- УРОК 1 ---------- */
+topic('l1.gruss', 1, 'Привет и пока', { lines: ['Guten Morgen — утром, Guten Tag — днём, Guten Abend — вечером.', 'Gute Nacht — перед сном.', 'Hallo и Tschüss — с друзьями.'] }, [
+  P('l1.morgen', 'Guten Morgen!', 'Доброе утро!'),
+  P('l1.tag', 'Guten Tag!', 'Добрый день!'),
+  P('l1.abend', 'Guten Abend!', 'Добрый вечер!'),
+  P('l1.nacht', 'Gute Nacht!', 'Спокойной ночи!'),
+  P('l1.hallo', 'Hallo!', 'Привет!'),
+  P('l1.tschuess', 'Tschüss!', 'Пока!'),
+  P('l1.wiedersehen', 'Auf Wiedersehen!', 'До свидания!'),
+  P('l1.bismorgen', 'Bis morgen!', 'До завтра!'),
+  P('l1.willkommen', 'Herzlich willkommen!', 'Добро пожаловать!')
+]);
+
+topic('l1.name', 1, 'Как тебя зовут', { lines: ['heißen = называться.', 'Sie = «Вы» (вежливо), du = «ты».'] }, [
+  P('l1.wieheissensie', 'Wie heißen Sie?', 'Как Вас зовут?'),
+  P('l1.ichheisse', 'Ich heiße Karim.', 'Меня зовут Карим.'),
+  P('l1.undsie', 'Und Sie?', 'А Вас?'),
+  P('l1.wieheisstdu', 'Wie heißt du?', 'Как тебя зовут?'),
+  P('l1.unddu', 'Und du?', 'А тебя?'),
+  P('l1.wieistihrname', 'Wie ist Ihr Name?', 'Как Ваше имя?'),
+  P('l1.meinname', 'Mein Name ist Ella Krüger.', 'Меня зовут Элла Крюгер.'),
+  P('l1.nachname', 'Mein Nachname ist Moussa.', 'Моя фамилия Мусса.')
+]);
+
+topic('l1.wer', 1, 'Кто это? Переспросить', { lines: ['Wer? = Кто?', 'Не расслышал — скажи «Wie bitte?»'] }, [
+  P('l1.wersindsie', 'Wer sind Sie?', 'Кто Вы?'),
+  P('l1.ichbin', 'Ich bin Tayo.', 'Я Тайо.'),
+  P('l1.sindsie', 'Sind Sie Frau Krüger?', 'Вы госпожа Крюгер?'),
+  P('l1.jarichtig', 'Ja, richtig.', 'Да, верно.'),
+  P('l1.neinichbin', 'Nein, ich bin Rabia.', 'Нет, я Рабия.'),
+  P('l1.weristdas', 'Wer ist das?', 'Кто это?'),
+  P('l1.dasistherr', 'Das ist Herr Moussa.', 'Это господин Мусса.'),
+  P('l1.weissnicht', 'Ich weiß es nicht.', 'Я не знаю.'),
+  P('l1.wiebitte', 'Wie bitte?', 'Что, простите?'),
+  P('l1.entschuldigung', 'Entschuldigung!', 'Извините!')
+]);
+
+topic('l1.dusie', 1, 'du или Sie', {
+  lines: ['du — другу, ребёнку. Sie — взрослому, незнакомому.', 'Нажми на строку — послушай.'],
+  table: { head: ['', 'kommen', 'heißen', 'sein'], rows: [['ich', 'komme', 'heiße', 'bin'], ['du', 'kommst', 'heißt', 'bist'], ['Sie', 'kommen', 'heißen', 'sind']] }
+}, [
+  G('l1.g.woherkommstdu', 'Woher ___ du?', 'kommst', ['kommst', 'kommen', 'komme'], 'Откуда ты?', ['endung', 'dusie']),
+  G('l1.g.woherkommensie', 'Woher ___ Sie?', 'kommen', ['kommen', 'kommst', 'kommt'], 'Откуда Вы?', ['endung', 'dusie']),
+  G('l1.g.ichkomme', 'Ich ___ aus Polen.', 'komme', ['komme', 'kommst', 'kommen'], 'Я из Польши.', ['endung']),
+  G('l1.g.heisstdu', 'Wie ___ du?', 'heißt', ['heißt', 'heißen', 'heiße'], 'Как тебя зовут?', ['endung', 'dusie']),
+  G('l1.g.heissensie', 'Wie ___ Sie?', 'heißen', ['heißen', 'heißt', 'heiße'], 'Как Вас зовут?', ['endung', 'dusie']),
+  G('l1.g.ichheisse', 'Ich ___ Miguel.', 'heiße', ['heiße', 'heißt', 'heißen'], 'Меня зовут Мигель.', ['endung']),
+  G('l1.g.bistdu', 'Wer ___ du?', 'bist', ['bist', 'sind', 'bin'], 'Кто ты?', ['sein', 'dusie']),
+  G('l1.g.sindsie', 'Wer ___ Sie?', 'sind', ['sind', 'bist', 'ist'], 'Кто Вы?', ['sein', 'dusie']),
+  G('l1.g.ichbin', 'Ich ___ Ana.', 'bin', ['bin', 'bist', 'ist'], 'Я Ана.', ['sein'])
+]);
+
+topic('l1.woher', 1, 'Откуда ты', { lines: ['Ich komme aus … = Я из …', 'Некоторые страны с der/dem: aus der Türkei, aus dem Iran.'] }, [
+  P('l1.woherkommensie', 'Woher kommen Sie?', 'Откуда Вы?'),
+  P('l1.woherkommstdu', 'Woher kommst du?', 'Откуда ты?'),
+  P('l1.auspolen', 'Ich komme aus Polen.', 'Я из Польши.'),
+  P('l1.syrien', 'Ich komme aus Syrien.', 'Я из Сирии.'),
+  P('l1.tuerkei', 'Ich komme aus der Türkei.', 'Я из Турции.'),
+  P('l1.ukraine', 'Ich komme aus der Ukraine.', 'Я из Украины.'),
+  P('l1.iran', 'Ich komme aus dem Iran.', 'Я из Ирана.'),
+  P('l1.wohnein', 'Ich wohne in Deutschland.', 'Я живу в Германии.'),
+  P('l1.seitjahren', 'Ich wohne seit drei Jahren in Deutschland.', 'Я живу в Германии уже три года.'),
+  D('l1.d.woher', 'Woher kommen Sie?', 'Ich komme aus Syrien.', 'Откуда Вы?', 'Я из Сирии.', ['Gut, danke.', 'Ich heiße Karim.'])
+]);
+
+topic('l1.geht', 1, 'Как дела', { lines: ['Wie geht es Ihnen? — вежливо.', 'Wie geht es dir? / Wie geht\'s? — другу.'] }, [
+  P('l1.wiegehtesihnen', 'Wie geht es Ihnen?', 'Как у Вас дела?'),
+  P('l1.wiegehtesdir', 'Wie geht es dir?', 'Как у тебя дела?'),
+  P('l1.wiegehts', 'Wie geht\'s?', 'Как дела?'),
+  P('l1.sehrgut', 'Sehr gut, danke.', 'Очень хорошо, спасибо.'),
+  P('l1.gutdanke', 'Gut, danke.', 'Хорошо, спасибо.'),
+  P('l1.ganzgut', 'Ganz gut.', 'Неплохо.'),
+  P('l1.esgehtso', 'Na ja, es geht so.', 'Ну, так себе.'),
+  P('l1.nichtsogut', 'Nicht so gut.', 'Не очень.'),
+  P('l1.undihnen', 'Und Ihnen?', 'А у Вас?'),
+  P('l1.unddir', 'Und dir?', 'А у тебя?'),
+  D('l1.d.geht', 'Wie geht es Ihnen?', 'Gut, danke. Und Ihnen?', 'Как у Вас дела?', 'Хорошо, спасибо. А у Вас?', ['Ich komme aus Polen.', 'Ich heiße Tayo.'])
+]);
+
+topic('l1.sprache', 1, 'Языки', {
+  lines: ['sprechen = говорить. С du и er/sie буква e меняется на i.'],
+  table: { head: ['', 'sprechen'], rows: [['ich', 'spreche'], ['du', 'sprichst'], ['er/sie', 'spricht'], ['Sie', 'sprechen']] }
+}, [
+  P('l1.welchesprachesie', 'Welche Sprache sprechen Sie?', 'На каком языке Вы говорите?'),
+  P('l1.welchesprachedu', 'Welche Sprache sprichst du?', 'На каком языке ты говоришь?'),
+  P('l1.sprechensieenglisch', 'Sprechen Sie Englisch?', 'Вы говорите по-английски?'),
+  P('l1.sprecherussisch', 'Ich spreche Russisch.', 'Я говорю по-русски.'),
+  P('l1.einbisschen', 'Ich spreche ein bisschen Deutsch.', 'Я немного говорю по-немецки.'),
+  P('l1.arabischund', 'Ich spreche Arabisch und Englisch.', 'Я говорю по-арабски и по-английски.'),
+  P('l1.erspricht', 'Er spricht Türkisch.', 'Он говорит по-турецки.'),
+  G('l1.g.sprichst', 'Welche Sprache ___ du?', 'sprichst', ['sprichst', 'sprechst', 'sprechen'], 'На каком языке ты говоришь?', ['vokwech', 'endung']),
+  D('l1.d.sprache', 'Sprechen Sie Englisch?', 'Ja, ein bisschen.', 'Вы говорите по-английски?', 'Да, немного.', ['Gut, danke.', 'Ich bin Tayo.'])
+]);
+
+topic('l1.pos', 1, 'Где стоит глагол', {
+  lines: ['Обычно глагол второй: Ich | komme | aus Polen.', 'С вопросом-словом тоже второй: Woher | kommst | du?', 'Вопрос «да или нет» — глагол первый: Kommst | du | aus Polen?']
+}, [
+  O('l1.o.1', 'Ich komme aus Polen.', 'Я из Польши.', ['Ich aus Polen komme.', 'Aus Polen ich komme.']),
+  O('l1.o.2', 'Woher kommst du?', 'Откуда ты?', ['Woher du kommst?', 'Du woher kommst?']),
+  O('l1.o.3', 'Kommst du aus Syrien?', 'Ты из Сирии?', ['Du aus Syrien kommst?', 'Aus Syrien du kommst?']),
+  O('l1.o.4', 'Mein Name ist Alex.', 'Меня зовут Алекс.', ['Mein Name Alex ist.', 'Name mein ist Alex.']),
+  O('l1.o.5', 'Wie heißt du?', 'Как тебя зовут?', ['Wie du heißt?', 'Du wie heißt?']),
+  O('l1.o.6', 'Sprechen Sie Deutsch?', 'Вы говорите по-немецки?', ['Sie Deutsch sprechen?', 'Deutsch Sie sprechen?']),
+  O('l1.o.7', 'Yasemin spricht Türkisch.', 'Ясемин говорит по-турецки.', ['Yasemin Türkisch spricht.', 'Türkisch Yasemin spricht.']),
+  O('l1.o.8', 'Sind Sie Herr Meyer?', 'Вы господин Майер?', ['Sie Herr Meyer sind?', 'Herr Meyer Sie sind?'])
+]);
+
+topic('l1.ersie', 1, 'Он и она', {
+  lines: ['er = он, sie = она. Глагол на -t: er kommt, sie spricht, er ist.']
+}, [
+  W('l1.frau', 'die Frau', 'женщина; госпожа', 'die Frauen'),
+  W('l1.mann', 'der Mann', 'мужчина', 'die Männer'),
+  W('l1.lehrer', 'der Deutschlehrer', 'учитель немецкого', 'die Deutschlehrer'),
+  W('l1.lehrerin', 'die Deutschlehrerin', 'учительница немецкого', 'die Deutschlehrerinnen'),
+  P('l1.erkommt', 'Er kommt aus Marokko.', 'Он из Марокко.'),
+  P('l1.siekommt', 'Sie kommt aus Portugal.', 'Она из Португалии.'),
+  P('l1.wieheisstfrau', 'Wie heißt die Frau?', 'Как зовут эту женщину?'),
+  P('l1.woistdenn', 'Wo ist denn Herr Moussa?', 'А где господин Мусса?'),
+  P('l1.kommtnicht', 'Er kommt nicht.', 'Он не придёт.'),
+  P('l1.krank', 'Sie ist krank.', 'Она болеет.'),
+  P('l1.hier', 'Er ist hier.', 'Он здесь.'),
+  G('l1.g.erist', 'Er ___ krank.', 'ist', ['ist', 'bist', 'sind'], 'Он болеет.', ['sein'])
+]);
+
+topic('l1.abc1', 1, 'Алфавит A–I', { lines: ['Буквы по-немецки называются почти как в латинице.', 'Нажми на букву — послушай.'] }, [
+  L('l1.abc.a', 'A', 'A', 'а', 'Apfel', 'яблоко'),
+  L('l1.abc.b', 'B', 'Be', 'бэ', 'Brot', 'хлеб'),
+  L('l1.abc.c', 'C', 'Ze', 'цэ', 'Computer', 'компьютер'),
+  L('l1.abc.d', 'D', 'De', 'дэ', 'Deutschland', 'Германия'),
+  L('l1.abc.e', 'E', 'E', 'э', 'Erdbeere', 'клубника'),
+  L('l1.abc.f', 'F', 'Ef', 'эф', 'Fußball', 'футбол'),
+  L('l1.abc.g', 'G', 'Ge', 'гэ', 'Gemüse', 'овощи'),
+  L('l1.abc.h', 'H', 'Ha', 'ха', 'Herz', 'сердце'),
+  L('l1.abc.i', 'I', 'I', 'и', 'ich', 'я')
+]);
+topic('l1.abc2', 1, 'Алфавит J–R', { lines: ['J = «йот», Q = «ку», R = «эр».'] }, [
+  L('l1.abc.j', 'J', 'Jott', 'йот', 'Jacke', 'куртка'),
+  L('l1.abc.k', 'K', 'Ka', 'ка', 'Kind', 'ребёнок'),
+  L('l1.abc.l', 'L', 'El', 'эль', 'Lampe', 'лампа'),
+  L('l1.abc.m', 'M', 'Em', 'эм', 'Milch', 'молоко'),
+  L('l1.abc.n', 'N', 'En', 'эн', 'Nudeln', 'лапша'),
+  L('l1.abc.o', 'O', 'O', 'о', 'Obst', 'фрукты'),
+  L('l1.abc.p', 'P', 'Pe', 'пэ', 'Polizist', 'полицейский'),
+  L('l1.abc.q', 'Q', 'Ku', 'ку', 'Quark', 'творог'),
+  L('l1.abc.r', 'R', 'Er', 'эр', 'Reis', 'рис')
+]);
+topic('l1.abc3', 1, 'Алфавит S–Z', { lines: ['V = «фау», W = «вэ», Z = «цэт».'] }, [
+  L('l1.abc.s', 'S', 'Es', 'эс', 'Salat', 'салат'),
+  L('l1.abc.t', 'T', 'Te', 'тэ', 'Telefon', 'телефон'),
+  L('l1.abc.u', 'U', 'U', 'у', 'Uhr', 'часы'),
+  L('l1.abc.v', 'V', 'Vau', 'фау', 'Vater', 'отец'),
+  L('l1.abc.w', 'W', 'We', 'вэ', 'Wo?', 'Где?'),
+  L('l1.abc.x', 'X', 'Ix', 'икс', 'Xylophon', 'ксилофон'),
+  L('l1.abc.y', 'Y', 'Ypsilon', 'ипсилон', 'Yoga', 'йога'),
+  L('l1.abc.z', 'Z', 'Zett', 'цэт', 'Zug', 'поезд')
+]);
+
+topic('l1.silben', 1, 'Слоги', { lines: ['Хлопай на каждый слог: Hal-lo = 2, Ste-fa-nie = 3.'] }, [
+  C('l1.sy.hallo', 'Hallo', 'Сколько слогов?', ['1', '2', '3', '4'], '2', 'silben'),
+  C('l1.sy.mann', 'Mann', 'Сколько слогов?', ['1', '2', '3', '4'], '1', 'silben'),
+  C('l1.sy.woher', 'woher', 'Сколько слогов?', ['1', '2', '3', '4'], '2', 'silben'),
+  C('l1.sy.sprache', 'Sprache', 'Сколько слогов?', ['1', '2', '3', '4'], '2', 'silben'),
+  C('l1.sy.arabisch', 'Arabisch', 'Сколько слогов?', ['1', '2', '3', '4'], '3', 'silben'),
+  C('l1.sy.franz', 'Französisch', 'Сколько слогов?', ['1', '2', '3', '4'], '3', 'silben'),
+  C('l1.sy.willkommen', 'willkommen', 'Сколько слогов?', ['1', '2', '3', '4'], '3', 'silben'),
+  C('l1.sy.stefanie', 'Stefanie', 'Сколько слогов?', ['1', '2', '3', '4'], '3', 'silben'),
+  C('l1.sy.hannover', 'Hannover', 'Сколько слогов?', ['1', '2', '3', '4'], '3', 'silben'),
+  C('l1.sy.entschuldigung', 'Entschuldigung', 'Сколько слогов?', ['1', '2', '3', '4'], '4', 'silben')
+]);
+
+/* ---------- УРОК 2 ---------- */
+topic('l2.fam', 2, 'Моя семья', { lines: ['der Vater, die Mutter, das Kind.', 'Учи слово сразу с der, die или das.'] }, [
+  W('l2.familie', 'die Familie', 'семья', 'die Familien'),
+  W('l2.vater', 'der Vater', 'отец', 'die Väter'),
+  W('l2.mutter', 'die Mutter', 'мать', 'die Mütter'),
+  W('l2.eltern', 'die Eltern', 'родители', 'только мн. ч.'),
+  W('l2.sohn', 'der Sohn', 'сын', 'die Söhne'),
+  W('l2.tochter', 'die Tochter', 'дочь', 'die Töchter'),
+  W('l2.kind', 'das Kind', 'ребёнок', 'die Kinder'),
+  W('l2.bruder', 'der Bruder', 'брат', 'die Brüder'),
+  W('l2.schwester', 'die Schwester', 'сестра', 'die Schwestern'),
+  W('l2.geschwister', 'die Geschwister', 'братья и сёстры', 'только мн. ч.'),
+  W('l2.herr', 'der Herr', 'господин', 'die Herren')
+]);
+
+topic('l2.mein', 2, 'mein или meine', {
+  lines: ['mein — для слов с der и das. meine — для слов с die и для «много».'],
+  table: { head: ['mein', 'meine'], rows: [['mein Vater', 'meine Mutter'], ['mein Sohn', 'meine Tochter'], ['mein Kind', 'meine Kinder']] }
+}, [
+  P('l2.dasistmeinefamilie', 'Das ist meine Familie.', 'Это моя семья.'),
+  P('l2.meinefrau', 'Das ist meine Frau.', 'Это моя жена.'),
+  P('l2.meinmann', 'Das ist mein Mann.', 'Это мой муж.'),
+  P('l2.meinekinder', 'Das sind meine Kinder.', 'Это мои дети.'),
+  P('l2.meinsohnheisst', 'Mein Sohn heißt Henryk.', 'Моего сына зовут Хенрик.'),
+  G('l2.g.meinvater', 'Das ist ___ Vater.', 'mein', ['mein', 'meine'], 'Это мой отец.', ['mein']),
+  G('l2.g.meinemutter', 'Das ist ___ Mutter.', 'meine', ['meine', 'mein'], 'Это моя мать.', ['mein']),
+  G('l2.g.meinkind', 'Das ist ___ Kind.', 'mein', ['mein', 'meine'], 'Это мой ребёнок.', ['mein']),
+  G('l2.g.meineeltern', 'Das sind ___ Eltern.', 'meine', ['meine', 'mein'], 'Это мои родители.', ['mein']),
+  G('l2.g.dassind', 'Das ___ meine Kinder.', 'sind', ['sind', 'ist'], 'Это мои дети.', ['sein'], 'Один — ist. Много — sind.'),
+  G('l2.g.dasist', 'Das ___ mein Bruder.', 'ist', ['ist', 'sind'], 'Это мой брат.', ['sein'], 'Один — ist. Много — sind.')
+]);
+
+topic('l2.z1', 2, 'Числа 0–10', { lines: ['Нажми на число — послушай.'] }, [
+  N('l2.n0', 0, 'null'), N('l2.n1', 1, 'eins'), N('l2.n2', 2, 'zwei'), N('l2.n3', 3, 'drei'), N('l2.n4', 4, 'vier'), N('l2.n5', 5, 'fünf'),
+  N('l2.n6', 6, 'sechs'), N('l2.n7', 7, 'sieben'), N('l2.n8', 8, 'acht'), N('l2.n9', 9, 'neun'), N('l2.n10', 10, 'zehn')
+]);
+topic('l2.z2', 2, 'Числа 11–20', { lines: ['13–19: число + zehn: dreizehn = 3 + 10.', 'Особые: elf (11), zwölf (12), sechzehn, siebzehn.'] }, [
+  N('l2.n11', 11, 'elf'), N('l2.n12', 12, 'zwölf'), N('l2.n13', 13, 'dreizehn'), N('l2.n14', 14, 'vierzehn'), N('l2.n15', 15, 'fünfzehn'),
+  N('l2.n16', 16, 'sechzehn'), N('l2.n17', 17, 'siebzehn'), N('l2.n18', 18, 'achtzehn'), N('l2.n19', 19, 'neunzehn'), N('l2.n20', 20, 'zwanzig')
+]);
+topic('l2.z3', 2, 'Числа 21–100', { lines: ['21 = einundzwanzig: «один-и-двадцать».', '30 = dreißig (с ß!), остальные десятки на -zig.'] }, [
+  N('l2.n21', 21, 'einundzwanzig'), N('l2.n22', 22, 'zweiundzwanzig'), N('l2.n28', 28, 'achtundzwanzig'), N('l2.n30', 30, 'dreißig'),
+  N('l2.n40', 40, 'vierzig'), N('l2.n50', 50, 'fünfzig'), N('l2.n60', 60, 'sechzig'), N('l2.n70', 70, 'siebzig'),
+  N('l2.n80', 80, 'achtzig'), N('l2.n90', 90, 'neunzig'), N('l2.n100', 100, 'hundert')
+]);
+
+topic('l2.alt', 2, 'Возраст: sie, Sie или sie', {
+  lines: ['Ich bin 30 Jahre alt. = Мне 30 лет.', 'sie + ist = она. sie + sind = они. Sie + sind = Вы.']
+}, [
+  P('l2.wiealtsindsie', 'Wie alt sind Sie?', 'Сколько Вам лет?'),
+  P('l2.ichbinjahre', 'Ich bin 30 Jahre alt.', 'Мне 30 лет.'),
+  P('l2.wiealtistihrtochter', 'Wie alt ist Ihre Tochter?', 'Сколько лет Вашей дочери?'),
+  P('l2.tochterfuenf', 'Meine Tochter ist fünf Jahre alt.', 'Моей дочери пять лет.'),
+  P('l2.wiealtistsie', 'Wie alt ist sie?', 'Сколько ей лет?'),
+  P('l2.sieist45', 'Sie ist 45 Jahre alt.', 'Ей 45 лет.'),
+  G('l2.g.altsie1', 'Das ist Ella. Wie alt ___ sie?', 'ist', ['ist', 'sind'], 'Это Элла. Сколько ей лет?', ['sieSie']),
+  G('l2.g.altsie2', 'Das sind Lea und Sara. Wie alt ___ sie?', 'sind', ['sind', 'ist'], 'Это Леа и Сара. Сколько им лет?', ['sieSie']),
+  G('l2.g.altSie', 'Herr Müller, wie alt ___ Sie?', 'sind', ['sind', 'ist', 'bist'], 'Господин Мюллер, сколько Вам лет?', ['sieSie']),
+  D('l2.d.alt', 'Wie alt sind Sie?', 'Ich bin 30 Jahre alt.', 'Сколько Вам лет?', 'Мне 30 лет.', ['Ich komme aus Polen.', 'Das ist mein Sohn.'])
+]);
+
+topic('l2.stand', 2, 'Женат, дети, братья и сёстры', { lines: ['keine Kinder = нет детей.'] }, [
+  W('l2.ledig', 'ledig', 'холост, не замужем'),
+  W('l2.verheiratet', 'verheiratet', 'женат, замужем'),
+  W('l2.geschieden', 'geschieden', 'разведён, разведена'),
+  W('l2.verwitwet', 'verwitwet', 'вдовец, вдова'),
+  P('l2.ichbinverheiratet', 'Ich bin verheiratet.', 'Я женат.'),
+  P('l2.habensiekinder', 'Haben Sie Kinder?', 'У Вас есть дети?'),
+  P('l2.ichhabeeinkind', 'Ich habe ein Kind.', 'У меня один ребёнок.'),
+  P('l2.zweikinder', 'Wir haben zwei Kinder.', 'У нас двое детей.'),
+  P('l2.keinekinder', 'Nein, ich habe keine Kinder.', 'Нет, у меня нет детей.'),
+  P('l2.wievielegeschwister', 'Wie viele Geschwister hast du?', 'Сколько у тебя братьев и сестёр?'),
+  P('l2.schwesterbruder', 'Sie hat eine Schwester und einen Bruder.', 'У неё есть сестра и брат.'),
+  D('l2.d.kinder', 'Haben Sie Kinder?', 'Ja, zwei.', 'У Вас есть дети?', 'Да, двое.', ['Ich bin 30 Jahre alt.', 'Aus Polen.'])
+]);
+
+topic('l2.habsein', 2, 'haben и sein полностью', {
+  lines: ['wir, ihr, sie — новые формы.'],
+  table: { head: ['', 'haben', 'sein'], rows: [['ich', 'habe', 'bin'], ['du', 'hast', 'bist'], ['er/sie', 'hat', 'ist'], ['wir', 'haben', 'sind'], ['ihr', 'habt', 'seid'], ['sie/Sie', 'haben', 'sind']] }
+}, [
+  G('l2.g.ichhabe', 'Ich ___ ein Kind.', 'habe', ['habe', 'hast', 'hat'], 'У меня один ребёнок.', ['sein']),
+  G('l2.g.duhast', 'Du ___ keine Kinder.', 'hast', ['hast', 'hat', 'habt'], 'У тебя нет детей.', ['sein']),
+  G('l2.g.erhat', 'Er ___ zwei Schwestern.', 'hat', ['hat', 'hast', 'haben'], 'У него две сестры.', ['sein']),
+  G('l2.g.wirhaben', 'Wir ___ zwei Kinder.', 'haben', ['haben', 'habt', 'hat'], 'У нас двое детей.', ['sein']),
+  G('l2.g.ihrhabt', '___ ihr Kinder?', 'Habt', ['Habt', 'Haben', 'Hast'], 'У вас есть дети?', ['sein']),
+  G('l2.g.wirsind', 'Wir ___ verheiratet.', 'sind', ['sind', 'seid', 'ist'], 'Мы женаты.', ['sein']),
+  G('l2.g.ihrseid', 'Ihr ___ geschieden.', 'seid', ['seid', 'sind', 'ist'], 'Вы (оба) разведены.', ['sein']),
+  G('l2.g.dubist', 'Du ___ geschieden.', 'bist', ['bist', 'ist', 'seid'], 'Ты разведён.', ['sein'])
+]);
+
+topic('l2.wohnen', 2, 'Где ты живёшь', {
+  lines: ['wohnen = жить (где-то). leben = жить.'],
+  table: { head: ['', 'wohnen', 'leben'], rows: [['ich', 'wohne', 'lebe'], ['du', 'wohnst', 'lebst'], ['er/sie', 'wohnt', 'lebt'], ['wir', 'wohnen', 'leben'], ['ihr', 'wohnt', 'lebt'], ['sie/Sie', 'wohnen', 'leben']] }
+}, [
+  P('l2.wowohnensie', 'Wo wohnen Sie?', 'Где Вы живёте?'),
+  P('l2.wowohnstdu', 'Wo wohnst du?', 'Где ты живёшь?'),
+  P('l2.wirwohnen', 'Wir wohnen in Köln.', 'Мы живём в Кёльне.'),
+  P('l2.wolebter', 'Wo lebt er?', 'Где он живёт?'),
+  P('l2.sielebt', 'Sie lebt in Deutschland.', 'Она живёт в Германии.'),
+  P('l2.polenleben', 'Wir kommen aus Polen, aber wir leben in Deutschland.', 'Мы из Польши, но живём в Германии.'),
+  G('l2.g.duwohnst', 'Wo ___ du?', 'wohnst', ['wohnst', 'wohnt', 'wohnen'], 'Где ты живёшь?', ['endung']),
+  G('l2.g.erwohnt', 'Er ___ in Frankfurt.', 'wohnt', ['wohnt', 'wohnst', 'wohnen'], 'Он живёт во Франкфурте.', ['endung']),
+  G('l2.g.wirleben', 'Wir ___ in Deutschland.', 'leben', ['leben', 'lebt', 'lebst'], 'Мы живём в Германии.', ['endung'])
+]);
+
+topic('l2.formular', 2, 'Анкета', { lines: ['Nachname = Familienname = фамилия.'] }, [
+  W('l2.vorname', 'der Vorname', 'имя', 'die Vornamen'),
+  W('l2.nachname', 'der Nachname', 'фамилия', 'die Nachnamen'),
+  W('l2.adresse', 'die Adresse', 'адрес', 'die Adressen'),
+  W('l2.strasse', 'die Straße', 'улица', 'die Straßen'),
+  W('l2.hausnummer', 'die Hausnummer', 'номер дома', 'die Hausnummern'),
+  W('l2.plz', 'die Postleitzahl', 'почтовый индекс (PLZ)', 'die Postleitzahlen'),
+  W('l2.wohnort', 'der Wohnort', 'место жительства', 'die Wohnorte'),
+  W('l2.telefonnummer', 'die Telefonnummer', 'номер телефона', 'die Telefonnummern'),
+  W('l2.handynummer', 'die Handynummer', 'номер мобильного', 'die Handynummern'),
+  W('l2.heimatland', 'das Heimatland', 'родина', 'die Heimatländer'),
+  P('l2.wieistihreadresse', 'Wie ist Ihre Adresse?', 'Какой у Вас адрес?'),
+  P('l2.formularaus', 'Füllen Sie bitte das Formular aus.', 'Заполните, пожалуйста, анкету.')
+]);
+
+topic('l2.buchst', 2, 'По буквам и «ещё раз»', { lines: ['Buchstabieren = говорить по буквам.', 'Не понял — Noch einmal, bitte.'] }, [
+  P('l2.buchstabieren', 'Buchstabieren Sie bitte.', 'Скажите, пожалуйста, по буквам.'),
+  P('l2.nocheinmal', 'Noch einmal, bitte.', 'Ещё раз, пожалуйста.'),
+  P('l2.dasstimmt', 'Das stimmt.', 'Это верно.'),
+  P('l2.welchestrasse', 'In welcher Straße wohnst du?', 'На какой улице ты живёшь?'),
+  P('l2.telefonnummerfrage', 'Wie ist Ihre Telefonnummer?', 'Какой у Вас номер телефона?'),
+  SP('l2.sp.moussa', 'Moussa'),
+  SP('l2.sp.krueger', 'Krüger'),
+  SP('l2.sp.salewska', 'Salewska'),
+  SP('l2.sp.koeln', 'Köln'),
+  SP('l2.sp.schulze', 'Schulze')
+]);
+
+topic('l2.umlaut', 2, 'Ä Ö Ü ß и сочетания букв', { lines: ['ä ≈ «э», ö ≈ «ё», ü ≈ «ю».', 'ß = «с». ei = «ай», eu = «ой», sch = «ш».'] }, [
+  L('l2.u.ae', 'ä', 'Käse', 'э', 'Käse', 'сыр'),
+  L('l2.u.oe', 'ö', 'Öl', 'ё', 'Öl', 'масло'),
+  L('l2.u.ue', 'ü', 'Übung', 'ю', 'Übung', 'упражнение'),
+  L('l2.u.sz', 'ß', 'Straße', 'с', 'Straße', 'улица'),
+  L('l2.u.au', 'au', 'Auge', 'ау', 'Auge', 'глаз'),
+  L('l2.u.ei', 'ei', 'nein', 'ай', 'nein', 'нет'),
+  L('l2.u.eu', 'eu', 'heute', 'ой', 'heute', 'сегодня'),
+  L('l2.u.ch', 'ch', 'ich', 'хь', 'ich', 'я'),
+  L('l2.u.sch', 'sch', 'Schule', 'ш', 'Schule', 'школа'),
+  L('l2.u.sp', 'sp', 'Sport', 'шп', 'Sport', 'спорт'),
+  L('l2.u.st', 'st', 'Stuhl', 'шт', 'Stuhl', 'стул'),
+  L('l2.u.qu', 'qu', 'Quiz', 'кв', 'Quiz', 'викторина')
+].map(i => (i.tags = ['umlaut'], i)));
+
+topic('l2.paare', 2, 'Что ты слышишь?', { lines: ['Слушай внимательно: слова очень похожи.'] }, [
+  PR('l2.s.schmitz', 'Schmitt', 'Schmitz'),
+  PR('l2.s.jelinski', 'Jelinski', 'Gelinski'),
+  PR('l2.s.voss', 'Voss', 'Voß', 'laenge'),
+  PR('l2.s.huebner', 'Hibner', 'Hübner', 'umlaut'),
+  PR('l2.s.clemens', 'Clement', 'Clemens')
+]);
+
+topic('l2.zs', 2, 'z, s, sch, ß', { lines: ['z = «ц», s перед гласной = «з», sch = «ш», ß = «с».'] }, [
+  C('l2.c.zwei', 'zwei', 'Какой звук?', ['z', 's', 'sch', 'ß'], 'z', 'laut'),
+  C('l2.c.zehn', 'zehn', 'Какой звук?', ['z', 's', 'sch', 'ß'], 'z', 'laut'),
+  C('l2.c.zwoelf', 'zwölf', 'Какой звук?', ['z', 's', 'sch', 'ß'], 'z', 'laut'),
+  C('l2.c.sohn', 'Sohn', 'Какой звук?', ['z', 's', 'sch', 'ß'], 's', 'laut'),
+  C('l2.c.sechs', 'sechs', 'Какой звук?', ['z', 's', 'sch', 'ß'], 's', 'laut'),
+  C('l2.c.sieben', 'sieben', 'Какой звук?', ['z', 's', 'sch', 'ß'], 's', 'laut'),
+  C('l2.c.schwester', 'Schwester', 'Какой звук?', ['z', 's', 'sch', 'ß'], 'sch', 'laut'),
+  C('l2.c.deutsch', 'Deutsch', 'Какой звук?', ['z', 's', 'sch', 'ß'], 'sch', 'laut'),
+  C('l2.c.heisse', 'heiße', 'Какой звук?', ['z', 's', 'sch', 'ß'], 'ß', 'laut'),
+  C('l2.c.weiss', 'weiß', 'Какой звук?', ['z', 's', 'sch', 'ß'], 'ß', 'laut')
+]);
+
+/* ---------- УРОК 3 ---------- */
+topic('l3.sachen1', 3, 'Вещи в классе: мебель и доска', { lines: ['der, die, das — у каждого слова своё.', 'Цвет помогает: der — синий, die — красный, das — зелёный.'] }, [
+  W('l3.tisch', 'der Tisch', 'стол', 'die Tische'),
+  W('l3.stuhl', 'der Stuhl', 'стул', 'die Stühle'),
+  W('l3.tuer', 'die Tür', 'дверь', 'die Türen'),
+  W('l3.fenster', 'das Fenster', 'окно', 'die Fenster'),
+  W('l3.lampe', 'die Lampe', 'лампа', 'die Lampen'),
+  W('l3.tafel', 'die Tafel', 'доска', 'die Tafeln'),
+  W('l3.papierkorb', 'der Papierkorb', 'корзина для бумаг', 'die Papierkörbe'),
+  W('l3.schluessel', 'der Schlüssel', 'ключ', 'die Schlüssel')
+]);
+topic('l3.sachen2', 3, 'Вещи в классе: сумка и пенал', { lines: ['Учи слово вместе с der, die или das.'] }, [
+  W('l3.kuli', 'der Kuli', 'ручка', 'die Kulis'),
+  W('l3.bleistift', 'der Bleistift', 'карандаш', 'die Bleistifte'),
+  W('l3.heft', 'das Heft', 'тетрадь', 'die Hefte'),
+  W('l3.tasche', 'die Tasche', 'сумка', 'die Taschen'),
+  W('l3.rucksack', 'der Rucksack', 'рюкзак', 'die Rucksäcke'),
+  W('l3.maeppchen', 'das Mäppchen', 'пенал', 'die Mäppchen'),
+  W('l3.radiergummi', 'der Radiergummi', 'ластик', 'die Radiergummis'),
+  W('l3.spitzer', 'der Spitzer', 'точилка', 'die Spitzer'),
+  W('l3.blatt', 'das Blatt', 'лист', 'die Blätter'),
+  W('l3.zettel', 'der Zettel', 'записка, листок', 'die Zettel'),
+  W('l3.cd', 'die CD', 'CD-диск', 'die CDs')
+]);
+
+topic('l3.art', 3, 'ein/eine → der/die/das', {
+  lines: ['ein/eine — «какой-то». der/die/das — «этот, уже знакомый».'],
+  table: { head: ['ein …', 'der …'], rows: [['ein Stuhl', 'der Stuhl'], ['eine Lampe', 'die Lampe'], ['ein Buch', 'das Buch']] }
+}, [
+  P('l3.einstuhl', 'Hier ist ein Stuhl. Der Stuhl ist alt.', 'Вот стул. Стул старый.'),
+  P('l3.einelampe', 'Hier ist eine Lampe. Die Lampe ist schön.', 'Вот лампа. Лампа красивая.'),
+  P('l3.einbuch', 'Hier ist ein Buch. Das Buch ist schön.', 'Вот книга. Книга красивая.'),
+  G('l3.g.derstuhl', 'Hier ist ein Stuhl. ___ Stuhl ist alt.', 'Der', ['Der', 'Die', 'Das'], 'Вот стул. Стул старый.', ['art']),
+  G('l3.g.dietasche', 'Hier ist eine Tasche. ___ Tasche ist alt.', 'Die', ['Die', 'Der', 'Das'], 'Вот сумка. Сумка старая.', ['art']),
+  G('l3.g.dasheft', 'Hier ist ein Heft. ___ Heft ist neu.', 'Das', ['Das', 'Der', 'Die'], 'Вот тетрадь. Тетрадь новая.', ['art']),
+  G('l3.g.einbleistift', 'Hier ist ___ Bleistift.', 'ein', ['ein', 'eine'], 'Вот карандаш.', ['art'], 'der/das → ein, die → eine.'),
+  G('l3.g.einetafel', 'Hier ist ___ Tafel.', 'eine', ['eine', 'ein'], 'Вот доска.', ['art'], 'der/das → ein, die → eine.')
+]);
+
+topic('l3.kein', 3, 'Что это? kein/keine', {
+  lines: ['ein → kein, eine → keine.', 'Das ist kein Stuhl. Das ist keine Tasche.']
+}, [
+  P('l3.wasistdas', 'Was ist das?', 'Что это?'),
+  P('l3.dasisteinbild', 'Das ist ein Bild.', 'Это картинка.'),
+  P('l3.isteinbleistift', 'Ist das ein Bleistift?', 'Это карандаш?'),
+  P('l3.keinbleistift', 'Nein, das ist kein Bleistift.', 'Нет, это не карандаш.'),
+  P('l3.keinetasche', 'Das ist keine Tasche. Das ist ein Rucksack.', 'Это не сумка. Это рюкзак.'),
+  P('l3.aufdeutsch', 'Wie heißt das auf Deutsch?', 'Как это по-немецки?'),
+  P('l3.einefrage', 'Entschuldigung, eine Frage.', 'Извините, вопрос.'),
+  G('l3.g.keinetuer', 'Ist das eine Tür? Nein, das ist ___ Tür.', 'keine', ['keine', 'kein', 'nicht'], 'Это дверь? Нет, это не дверь.', ['kein']),
+  G('l3.g.keinstuhl', 'Ist das ein Stuhl? Nein, das ist ___ Stuhl.', 'kein', ['kein', 'keine', 'nicht'], 'Это стул? Нет, это не стул.', ['kein']),
+  D('l3.d.wasistdas', 'Was ist das?', 'Das ist ein Kuli.', 'Что это?', 'Это ручка.', ['Ich bin Tayo.', 'Gut, danke.'])
+]);
+
+topic('l3.buch', 3, 'В учебнике и сложные слова', {
+  lines: ['Сложное слово берёт der/die/das от последней части.', 'der Kurs + das Buch = das Kursbuch.']
+}, [
+  W('l3.buch', 'das Buch', 'книга', 'die Bücher'),
+  W('l3.bild', 'das Bild', 'картинка', 'die Bilder'),
+  W('l3.seite', 'die Seite', 'страница', 'die Seiten'),
+  W('l3.uebung', 'die Übung', 'упражнение', 'die Übungen'),
+  W('l3.wort', 'das Wort', 'слово', 'die Wörter'),
+  W('l3.hausaufgabe', 'die Hausaufgabe', 'домашнее задание', 'die Hausaufgaben', { tags: ['komp'] }),
+  W('l3.kursbuch', 'das Kursbuch', 'учебник', 'die Kursbücher', { tags: ['komp'] }),
+  W('l3.woerterbuch', 'das Wörterbuch', 'словарь', 'die Wörterbücher', { tags: ['komp'] }),
+  W('l3.landkarte', 'die Landkarte', 'карта (страны)', 'die Landkarten', { tags: ['komp'] }),
+  W('l3.familienname', 'der Familienname', 'фамилия', 'die Familiennamen', { tags: ['komp'] })
+]);
+
+topic('l3.verben', 3, 'Что делаем на уроке', { lines: ['Глаголы в словаре кончаются на -en: lernen, hören.'] }, [
+  W('l3.hoeren', 'hören', 'слушать'),
+  W('l3.lesen', 'lesen', 'читать'),
+  W('l3.schreiben', 'schreiben', 'писать'),
+  W('l3.sprechen', 'sprechen', 'говорить'),
+  W('l3.fragen', 'fragen', 'спрашивать'),
+  W('l3.antworten', 'antworten', 'отвечать'),
+  W('l3.lernen', 'lernen', 'учить'),
+  W('l3.verstehen', 'verstehen', 'понимать'),
+  W('l3.erklaeren', 'erklären', 'объяснять'),
+  P('l3.pausemachen', 'eine Pause machen', 'сделать перерыв')
+]);
+
+topic('l3.konj', 3, 'Спряжение полностью', {
+  lines: ['ihr = «вы» (несколько друзей). Глагол с ihr на -t: ihr lernt.'],
+  table: { head: ['', 'lernen', 'sein', 'lesen'], rows: [['ich', 'lerne', 'bin', 'lese'], ['du', 'lernst', 'bist', 'liest'], ['er/sie', 'lernt', 'ist', 'liest'], ['wir', 'lernen', 'sind', 'lesen'], ['ihr', 'lernt', 'seid', 'lest'], ['sie/Sie', 'lernen', 'sind', 'lesen']] }
+}, [
+  G('l3.g.lernstdu', '___ du Deutsch?', 'Lernst', ['Lernst', 'Lernt', 'Lerne'], 'Ты учишь немецкий?', ['endung']),
+  G('l3.g.lerntihr', '___ ihr Deutsch?', 'Lernt', ['Lernt', 'Lernst', 'Lernen'], 'Вы (все) учите немецкий?', ['endung']),
+  G('l3.g.seidihr', '___ ihr im Deutschkurs?', 'Seid', ['Seid', 'Sind', 'Ist'], 'Вы (все) на курсе немецкого?', ['sein']),
+  G('l3.g.wirsind', 'Ja, klar, wir ___ im Deutschkurs.', 'sind', ['sind', 'seid', 'ist'], 'Да, конечно, мы на курсе немецкого.', ['sein']),
+  G('l3.g.liest', 'Er ___ ein Buch.', 'liest', ['liest', 'lest', 'lesen'], 'Он читает книгу.', ['vokwech']),
+  G('l3.g.machst', 'Was ___ du?', 'machst', ['machst', 'macht', 'mache'], 'Что ты делаешь?', ['endung']),
+  G('l3.g.ihrmacht', 'Was ___ ihr?', 'macht', ['macht', 'machst', 'machen'], 'Что вы (все) делаете?', ['endung']),
+  G('l3.g.antwortest', 'Du ___ richtig.', 'antwortest', ['antwortest', 'antwortst', 'antworten'], 'Ты отвечаешь правильно.', ['endung'], 'Если основа кончается на -t, добавляем e: du antwortest.'),
+  G('l3.g.spricht', 'Sie ___ schnell.', 'spricht', ['spricht', 'sprecht', 'sprechen'], 'Она говорит быстро.', ['vokwech'])
+]);
+
+topic('l3.kurs', 3, 'Фразы на уроке', { lines: ['Эти фразы помогут на любом курсе.'] }, [
+  P('l3.lernstdu', 'Lernst du Deutsch?', 'Ты учишь немецкий?'),
+  P('l3.jaunddu', 'Ja, und du?', 'Да, а ты?'),
+  P('l3.nochfragen', 'Noch Fragen?', 'Ещё вопросы?'),
+  P('l3.ichhabefrage', 'Ich habe eine Frage.', 'У меня вопрос.'),
+  P('l3.jabitte', 'Ja, bitte?', 'Да, слушаю?'),
+  P('l3.langsam', 'Noch einmal langsam, bitte.', 'Ещё раз медленно, пожалуйста.'),
+  P('l3.erklaert', 'Er erklärt alles noch einmal.', 'Он объясняет всё ещё раз.'),
+  P('l3.pausejetzt', 'Wir machen jetzt eine Pause.', 'Сейчас у нас перерыв.'),
+  P('l3.blattpapier', 'Hast du ein Blatt Papier?', 'У тебя есть лист бумаги?'),
+  P('l3.kulibleistift', 'Wir schreiben mit Kuli und Bleistift.', 'Мы пишем ручкой и карандашом.')
+]);
+
+topic('l3.nicht', 3, 'nicht и противоположности', {
+  lines: ['nicht = «не»: Ich verstehe nicht.', 'Перед предметом не nicht, а kein: kein Buch.']
+}, [
+  W('l3.grossklein', 'groß – klein', 'большой – маленький'),
+  W('l3.schnelllangsam', 'schnell – langsam', 'быстро – медленно'),
+  W('l3.richtigfalsch', 'richtig – falsch', 'правильно – неправильно'),
+  W('l3.altneu', 'alt – neu', 'старый – новый'),
+  P('l3.verstehenicht', 'Ich verstehe nicht.', 'Я не понимаю.'),
+  P('l3.nichtalles', 'Er versteht nicht alles.', 'Он понимает не всё.'),
+  P('l3.nichtrichtig', 'Das ist nicht richtig.', 'Это неправильно.'),
+  G('l3.g.nicht1', 'Ich lese ___.', 'nicht', ['nicht', 'kein', 'keine'], 'Я не читаю.', ['kein']),
+  G('l3.g.nicht2', 'Er kommt ___ aus Polen.', 'nicht', ['nicht', 'kein', 'keine'], 'Он не из Польши.', ['kein']),
+  G('l3.g.keinbuch', 'Das ist ___ Buch.', 'kein', ['kein', 'nicht', 'keine'], 'Это не книга.', ['kein'])
+]);
+
+topic('l3.woche', 3, 'Дни недели', { lines: ['Неделя в Германии начинается с понедельника.', 'Все дни — der: der Montag.'] }, [
+  W('l3.montag', 'der Montag', 'понедельник', 'die Montage'),
+  W('l3.dienstag', 'der Dienstag', 'вторник', 'die Dienstage'),
+  W('l3.mittwoch', 'der Mittwoch', 'среда', 'die Mittwoche'),
+  W('l3.donnerstag', 'der Donnerstag', 'четверг', 'die Donnerstage'),
+  W('l3.freitag', 'der Freitag', 'пятница', 'die Freitage'),
+  W('l3.samstag', 'der Samstag', 'суббота', 'die Samstage'),
+  W('l3.sonntag', 'der Sonntag', 'воскресенье', 'die Sonntage'),
+  P('l3.heutemontag', 'Heute ist Montag.', 'Сегодня понедельник.'),
+  P('l3.endlichfreitag', 'Endlich Freitag!', 'Наконец-то пятница!'),
+  P('l3.schoeneswe', 'Schönes Wochenende!', 'Хороших выходных!')
+]);
+
+topic('l3.tage', 3, 'Вчера, сегодня, завтра', { lines: ['gestern war … = вчера был …', 'heute ist … = сегодня …'] }, [
+  W('l3.heute', 'heute', 'сегодня'),
+  W('l3.morgen', 'morgen', 'завтра'),
+  W('l3.uebermorgen', 'übermorgen', 'послезавтра'),
+  W('l3.gestern', 'gestern', 'вчера'),
+  W('l3.vorgestern', 'vorgestern', 'позавчера'),
+  P('l3.gesternwar', 'Gestern war Donnerstag.', 'Вчера был четверг.'),
+  P('l3.morgennicht', 'Morgen ist nicht Dienstag.', 'Завтра не вторник.'),
+  P('l3.samstagkein', 'Am Samstag ist kein Deutschkurs.', 'В субботу нет курса немецкого.')
+]);
+
+topic('l3.mail', 3, 'Пишем e-mail', { lines: ['Женщине — Liebe …, мужчине — Lieber …', 'В конце — Viele Grüße.'] }, [
+  P('l3.hallorafael', 'Hallo Rafael,', 'Привет, Рафаэль,'),
+  P('l3.liebeana', 'Liebe Ana,', 'Дорогая Ана,'),
+  P('l3.lieberkarim', 'Lieber Karim,', 'Дорогой Карим,'),
+  P('l3.wiegehtesdirmail', 'wie geht es dir?', 'как у тебя дела?'),
+  P('l3.mirgehtesgut', 'Mir geht es gut.', 'У меня всё хорошо.'),
+  P('l3.vielegruesse', 'Viele Grüße', 'С приветом'),
+  P('l3.ichschreibe', 'Ich schreibe eine E-Mail.', 'Я пишу e-mail.'),
+  G('l3.g.liebe', '___ Ana,', 'Liebe', ['Liebe', 'Lieber'], 'Дорогая Ана,', [], 'Женщине — Liebe, мужчине — Lieber.')
+]);
+
+topic('l3.vokal', 3, 'Долгие и краткие гласные', { lines: ['Долгий звук тянется: Sohn. Краткий — коротко: Sonne.', 'Перед двумя согласными звук обычно краткий.'] }, [
+  C('l3.v.igel', 'Igel', 'Звук долгий или краткий?', ['долгий', 'краткий'], 'долгий', 'laenge'),
+  C('l3.v.kind', 'Kind', 'Звук долгий или краткий?', ['долгий', 'краткий'], 'краткий', 'laenge'),
+  C('l3.v.vater', 'Vater', 'Звук долгий или краткий?', ['долгий', 'краткий'], 'долгий', 'laenge'),
+  C('l3.v.land', 'Land', 'Звук долгий или краткий?', ['долгий', 'краткий'], 'краткий', 'laenge'),
+  C('l3.v.sohn', 'Sohn', 'Звук долгий или краткий?', ['долгий', 'краткий'], 'долгий', 'laenge'),
+  C('l3.v.sonne', 'Sonne', 'Звук долгий или краткий?', ['долгий', 'краткий'], 'краткий', 'laenge'),
+  C('l3.v.gut', 'gut', 'Звук долгий или краткий?', ['долгий', 'краткий'], 'долгий', 'laenge'),
+  C('l3.v.nummer', 'Nummer', 'Звук долгий или краткий?', ['долгий', 'краткий'], 'краткий', 'laenge'),
+  C('l3.v.tee', 'Tee', 'Звук долгий или краткий?', ['долгий', 'краткий'], 'долгий', 'laenge'),
+  C('l3.v.sechs', 'sechs', 'Звук долгий или краткий?', ['долгий', 'краткий'], 'краткий', 'laenge'),
+  PR('l3.s.schoen', 'schon', 'schön', 'umlaut')
+]);
+
+topic('l3.betonung', 3, 'Ударение в сложных словах', { lines: ['Ударение обычно на первой части: KURSbuch, HAUSnummer.'] }, [
+  C('l3.b.kursbuch', 'Kursbuch', 'Где ударение?', ['KURS-buch', 'kurs-BUCH'], 'KURS-buch', 'betonung'),
+  C('l3.b.kursraum', 'Kursraum', 'Где ударение?', ['KURS-raum', 'kurs-RAUM'], 'KURS-raum', 'betonung'),
+  C('l3.b.woerterbuch', 'Wörterbuch', 'Где ударение?', ['WÖR-ter-buch', 'wör-ter-BUCH'], 'WÖR-ter-buch', 'betonung'),
+  C('l3.b.deutschbuch', 'Deutschbuch', 'Где ударение?', ['DEUTSCH-buch', 'deutsch-BUCH'], 'DEUTSCH-buch', 'betonung'),
+  C('l3.b.uebungsbuch', 'Übungsbuch', 'Где ударение?', ['Ü-bungs-buch', 'ü-bungs-BUCH'], 'Ü-bungs-buch', 'betonung'),
+  C('l3.b.heimatland', 'Heimatland', 'Где ударение?', ['HEI-mat-land', 'hei-mat-LAND'], 'HEI-mat-land', 'betonung'),
+  C('l3.b.hausnummer', 'Hausnummer', 'Где ударение?', ['HAUS-num-mer', 'haus-NUM-mer'], 'HAUS-num-mer', 'betonung'),
+  C('l3.b.handynummer', 'Handynummer', 'Где ударение?', ['HAN-dy-num-mer', 'han-dy-NUM-mer'], 'HAN-dy-num-mer', 'betonung')
+]);
+
+/* Справочник: таблицы из конца книги (Grammatik), по урокам */
+const REF = [
+  { lesson: 1, title: 'Порядок слов', table: { head: ['', 'место 1', 'место 2', '…'], rows: [['Утверждение', 'Ich', 'bin', 'Paula Kruse.'], ['W-вопрос', 'Woher', 'kommst', 'du?'], ['Да/нет', 'Sprichst', 'du', 'Deutsch?']] } },
+  { lesson: 1, title: 'Окончания глагола', table: { head: ['', 'kommen', 'heißen', 'sprechen', 'sein'], rows: [['ich', 'komme', 'heiße', 'spreche', 'bin'], ['du', 'kommst', 'heißt', 'sprichst', 'bist'], ['er/sie', 'kommt', 'heißt', 'spricht', 'ist'], ['Sie', 'kommen', 'heißen', 'sprechen', 'sind']] } },
+  { lesson: 2, title: 'haben, wohnen, leben, sein', table: { head: ['', 'haben', 'wohnen', 'leben', 'sein'], rows: [['ich', 'habe', 'wohne', 'lebe', 'bin'], ['du', 'hast', 'wohnst', 'lebst', 'bist'], ['er/sie', 'hat', 'wohnt', 'lebt', 'ist'], ['wir', 'haben', 'wohnen', 'leben', 'sind'], ['ihr', 'habt', 'wohnt', 'lebt', 'seid'], ['sie/Sie', 'haben', 'wohnen', 'leben', 'sind']] } },
+  { lesson: 2, title: 'Личные местоимения', table: { head: ['', ''], rows: [['ich', 'я'], ['du', 'ты'], ['er / sie / es', 'он / она / оно'], ['wir', 'мы'], ['ihr', 'вы (друзья)'], ['sie / Sie', 'они / Вы']] } },
+  { lesson: 2, title: 'mein / meine', table: { head: ['', 'mein', 'meine'], rows: [['der', 'mein Vater', ''], ['die', '', 'meine Mutter'], ['das', 'mein Kind', ''], ['мн. ч.', '', 'meine Geschwister']] } },
+  { lesson: 3, title: 'Артикль', table: { head: ['', 'der/die/das', 'ein/eine', 'kein/keine'], rows: [['м. р.', 'der Bleistift', 'ein Bleistift', 'kein Bleistift'], ['ж. р.', 'die Tasche', 'eine Tasche', 'keine Tasche'], ['ср. р.', 'das Buch', 'ein Buch', 'kein Buch']] } },
+  { lesson: 3, title: 'machen, sprechen, lesen, sein', table: { head: ['', 'machen', 'sprechen', 'lesen', 'sein'], rows: [['ich', 'mache', 'spreche', 'lese', 'bin'], ['du', 'machst', 'sprichst', 'liest', 'bist'], ['er/sie', 'macht', 'spricht', 'liest', 'ist'], ['wir', 'machen', 'sprechen', 'lesen', 'sind'], ['ihr', 'macht', 'sprecht', 'lest', 'seid'], ['sie/Sie', 'machen', 'sprechen', 'lesen', 'sind']] } },
+  { lesson: 3, title: 'nicht и kein', table: { head: ['kein / keine', 'nicht'], rows: [['Ich habe keine Frage.', 'Ich weiß nicht.'], ['Das ist kein Problem.', 'Das ist nicht richtig.']] } },
+  { lesson: 3, title: 'Сложные слова', table: { head: ['', '', '='], rows: [['die Familie', 'der Name', 'der Familienname'], ['das Land', 'die Karte', 'die Landkarte'], ['der Kurs', 'das Buch', 'das Kursbuch'], ['die Wörter', 'das Buch', 'das Wörterbuch']] } }
+];
+
+const FACTS = [
+  'В Германии 16 федеральных земель.',
+  'Столица Германии — Берлин.',
+  'В немецком все существительные пишутся с большой буквы: der Tisch, die Lampe.',
+  'Неделя в Германии начинается с понедельника.',
+  'Почтовый индекс в Германии — пять цифр.',
+  'По воскресеньям большинство магазинов в Германии закрыто.',
+  'В Швейцарии не пишут ß, там пишут ss: Strasse.',
+  'Tschüss — так прощаются с друзьями. Auf Wiedersehen — вежливо.',
+  '21 по-немецки звучит как «один-и-двадцать»: einundzwanzig.',
+  'За многие бутылки в Германии берут залог — Pfand. Пустые бутылки сдают в магазине.',
+  'Немецкий — родной язык не только в Германии, но и в Австрии и части Швейцарии.',
+  'Полное имя по-немецки: Vorname (имя) + Nachname (фамилия).'
+];
+
+/* ===== ОТ ФРАЗЫ К СЛОВУ =====
+   GL: перевод слово за словом. Ключ — слово в нижнем регистре.
+   [перевод, тип, пояснение]. Тип: v — глагол, q — вопросительное слово, a — артикль, n — имя/город/страна.
+   Перевод глагола может зависеть от того, кто действует: { ich, du, er, wir, ihr, Sie, pl, inf }.
+   Переводы и пояснения составлены для приложения (в учебнике их нет). */
+const GL = {
+  // вопросительные слова
+  wie: ['как', 'q', 'wie — как'], wo: ['где', 'q', 'wo — где'], woher: ['откуда', 'q', 'woher — откуда'], wer: ['кто', 'q', 'wer — кто'],
+  was: ['что', 'q', 'was — что'], welche: ['какой', 'q', 'welche — какой, какая'], welcher: ['какой', 'q', 'welcher — какой (In welcher Straße? — На какой улице?)'],
+  // глаголы
+  heiße: ['зовусь', 'v', 'heißen — называться. ich heiße'],
+  heißt: [{ du: 'зовёшься', er: 'зовётся', ihr: 'зовётесь' }, 'v', 'heißen — называться. du heißt, er/sie heißt'],
+  heißen: [{ Sie: 'зовётесь', wir: 'зовёмся', pl: 'зовутся', inf: 'называться' }, 'v', 'heißen — называться. Sie heißen'],
+  bin: ['есть', 'v', 'sein — быть. ich bin. По-русски обычно не говорим: «я Тайо»'],
+  bist: ['есть', 'v', 'sein — быть. du bist'],
+  ist: ['есть', 'v', 'sein — быть. er/sie/es ist. По-русски часто пропускаем: «это Мусса»'],
+  sind: ['есть', 'v', 'sein — быть. wir sind, Sie sind, sie sind'],
+  seid: ['есть', 'v', 'sein — быть. ihr seid'],
+  war: ['был', 'v', 'war — был (sein в прошлом)'],
+  komme: ['прихожу', 'v', 'kommen — приходить. Ich komme aus … = я родом из …'],
+  kommst: ['приходишь', 'v', 'kommen — приходить. du kommst'],
+  kommt: [{ er: 'приходит', ihr: 'приходите' }, 'v', 'kommen — приходить. er/sie kommt'],
+  kommen: [{ Sie: 'приходите', wir: 'приходим', pl: 'приходят', inf: 'приходить' }, 'v', 'kommen — приходить. Sie kommen, wir kommen'],
+  wohne: ['живу', 'v', 'wohnen — жить. ich wohne'], wohnst: ['живёшь', 'v', 'wohnen — жить. du wohnst'],
+  wohnt: [{ er: 'живёт', ihr: 'живёте' }, 'v', 'wohnen — жить. er/sie wohnt'],
+  wohnen: [{ Sie: 'живёте', wir: 'живём', pl: 'живут', inf: 'жить' }, 'v', 'wohnen — жить. Sie wohnen, wir wohnen'],
+  lebe: ['живу', 'v', 'leben — жить. ich lebe'], lebt: [{ er: 'живёт', ihr: 'живёте' }, 'v', 'leben — жить. er/sie lebt'],
+  leben: [{ Sie: 'живёте', wir: 'живём', pl: 'живут', inf: 'жить' }, 'v', 'leben — жить. wir leben'],
+  geht: ['идёт', 'v', 'gehen — идти. Wie geht es? = Как дела? (дословно «как идёт?»)'],
+  "geht's": ['идёт', 'v', "geht's = geht es. Wie geht's? = Как дела?"],
+  spreche: ['говорю', 'v', 'sprechen — говорить. ich spreche'], sprichst: ['говоришь', 'v', 'sprechen — говорить. du sprichst (e → i)'],
+  spricht: ['говорит', 'v', 'sprechen — говорить. er/sie spricht (e → i)'],
+  sprechen: [{ Sie: 'говорите', wir: 'говорим', pl: 'говорят', inf: 'говорить' }, 'v', 'sprechen — говорить. Sie sprechen'],
+  habe: ['имею', 'v', 'haben — иметь. Ich habe … = У меня есть …'], hast: ['имеешь', 'v', 'haben — иметь. du hast'],
+  hat: ['имеет', 'v', 'haben — иметь. er/sie hat'], habt: ['имеете', 'v', 'haben — иметь. ihr habt'],
+  haben: [{ Sie: 'имеете', wir: 'имеем', pl: 'имеют', inf: 'иметь' }, 'v', 'haben — иметь. wir haben, Sie haben'],
+  stimmt: ['верно', 'v', 'stimmen — быть верным. Das stimmt = Это верно'],
+  weiß: ['знаю', 'v', 'wissen — знать. ich weiß'],
+  lese: ['читаю', 'v', 'lesen — читать. ich lese'], liest: ['читает', 'v', 'lesen — читать. du liest, er liest (e → ie)'],
+  lerne: ['учу', 'v', 'lernen — учить. ich lerne'], lernst: ['учишь', 'v', 'lernen — учить. du lernst'],
+  lernt: [{ er: 'учит', ihr: 'учите' }, 'v', 'lernen — учить. er lernt, ihr lernt'],
+  lernen: [{ Sie: 'учите', wir: 'учим', pl: 'учат', inf: 'учить' }, 'v', 'lernen — учить. Sie lernen'],
+  mache: ['делаю', 'v', 'machen — делать. ich mache'], machst: ['делаешь', 'v', 'machen — делать. du machst'],
+  macht: [{ er: 'делает', ihr: 'делаете' }, 'v', 'machen — делать. er macht, ihr macht'],
+  machen: [{ Sie: 'делаете', wir: 'делаем', pl: 'делают', inf: 'делать' }, 'v', 'machen — делать. eine Pause machen = сделать перерыв'],
+  schreibe: ['пишу', 'v', 'schreiben — писать. ich schreibe'], schreibt: ['пишет', 'v', 'schreiben — писать. er schreibt'],
+  schreiben: [{ Sie: 'пишете', wir: 'пишем', pl: 'пишут', inf: 'писать' }, 'v', 'schreiben — писать. wir schreiben'],
+  verstehe: ['понимаю', 'v', 'verstehen — понимать. ich verstehe'], verstehst: ['понимаешь', 'v', 'verstehen — понимать. du verstehst'],
+  versteht: ['понимает', 'v', 'verstehen — понимать. er versteht'],
+  erklärt: ['объясняет', 'v', 'erklären — объяснять. er erklärt'],
+  antwortest: ['отвечаешь', 'v', 'antworten — отвечать. du antwortest'],
+  füllen: ['заполните', 'v', 'ausfüllen — заполнять. Füllen Sie … aus: aus уходит в конец'],
+  buchstabieren: ['скажите по буквам', 'v', 'buchstabieren — говорить по буквам'],
+  // люди и местоимения
+  ich: ['я', '', 'ich — я'], du: ['ты', '', 'du — ты (другу)'], er: ['он', '', 'er — он'], wir: ['мы', '', 'wir — мы'], es: ['оно', '', 'es — оно. Wie geht es? — дословно «как идёт оно?»'],
+  mir: ['мне', '', 'mir — мне'], dir: ['тебе', '', 'dir — тебе'], ihnen: ['Вам', '', 'Ihnen — Вам (вежливо)'],
+  mein: ['мой', '', 'mein — мой (der/das-слова: mein Vater, mein Kind)'], meine: ['моя', '', 'meine — моя, мои (die-слова и мн. ч.: meine Mutter, meine Kinder)'],
+  ihre: ['Ваша', '', 'Ihre — Ваша (вежливо)'],
+  // артикли и маленькие слова
+  der: ['(der)', 'a', 'der — артикль: слово мужского рода. Не переводится'], die: ['(die)', 'a', 'die — артикль: женский род или мн. ч. Не переводится'],
+  dem: ['(dem)', 'a', 'dem — форма артикля: aus dem Iran'], ein: ['(один)', 'a', 'ein — «один, какой-то». Часто не переводится'],
+  eine: ['(одна)', 'a', 'eine — «одна, какая-то» (для die-слов). Часто не переводится'], einen: ['(одного)', 'a', 'einen — форма ein: Sie hat einen Bruder'],
+  kein: ['не', '', 'kein = «не» перед словом, где был бы ein: ein Stuhl → kein Stuhl'], keine: ['не / нет', '', 'keine = «не, нет» (die-слова и мн. ч.): keine Kinder — нет детей'],
+  nicht: ['не', '', 'nicht — не'], und: ['и', '', 'und — и'], aber: ['но', '', 'aber — но'], aus: ['из', '', 'aus — из'], in: ['в', '', 'in — в'],
+  im: ['в', '', 'im = in dem — в'], am: ['в', '', 'am Samstag — в субботу (am = an dem)'], mit: ['(чем)', '', 'mit — с, чем: mit Kuli — ручкой'],
+  seit: ['уже', '', 'seit — уже (сколько времени): seit drei Jahren — уже три года'], bis: ['до', '', 'bis — до'], auf: ['на', '', 'auf — на'],
+  noch: ['ещё', '', 'noch — ещё'], einmal: ['раз', '', 'einmal — один раз. Noch einmal = ещё раз'], so: ['так', '', 'so — так'],
+  sehr: ['очень', '', 'sehr — очень'], ganz: ['вполне', '', 'ganz — вполне, совсем'], denn: ['же', '', 'denn — «же, а» в вопросе, не переводится'],
+  na: ['ну', '', 'na ja — ну'], ja: ['да', '', 'ja — да'], nein: ['нет', '', 'nein — нет'], bitte: ['пожалуйста', '', 'bitte — пожалуйста'],
+  danke: ['спасибо', '', 'danke — спасибо'], hier: ['здесь', '', 'hier — здесь, вот'], jetzt: ['сейчас', '', 'jetzt — сейчас'],
+  heute: ['сегодня', '', 'heute — сегодня'], gestern: ['вчера', '', 'gestern — вчера'], morgen: ['завтра', '', 'morgen — завтра. Но Guten Morgen — доброе утро'],
+  endlich: ['наконец', '', 'endlich — наконец'], alles: ['всё', '', 'alles — всё'], viele: ['много', '', 'viele — много. Wie viele? — сколько?'],
+  bisschen: ['немножко', '', 'ein bisschen — немножко'], klar: ['ясно', '', 'klar — ясно, конечно'], richtig: ['верно', '', 'richtig — верно, правильно'],
+  falsch: ['неверно', '', 'falsch — неверно'], langsam: ['медленно', '', 'langsam — медленно'], schnell: ['быстро', '', 'schnell — быстро'],
+  gut: ['хорошо', '', 'gut — хорошо, хороший'], alt: ['старый', '', 'alt — старый. Wie alt? = сколько лет? (дословно «как стар?»)'],
+  neu: ['новый', '', 'neu — новый'], groß: ['большой', '', 'groß — большой'], klein: ['маленький', '', 'klein — маленький'],
+  schön: ['красивый', '', 'schön — красивый'], schönes: ['хороших', '', 'Schönes Wochenende — хороших выходных'], krank: ['болеет', '', 'krank — больной'],
+  verheiratet: ['женат', '', 'verheiratet — женат, замужем'], geschieden: ['разведён', '', 'geschieden — разведён(а)'],
+  guten: ['добрый', '', 'guten — добрый (Guten Tag)'], gute: ['доброй', '', 'Gute Nacht — спокойной ночи'],
+  liebe: ['дорогая', '', 'Liebe Ana — дорогая (женщине)'], lieber: ['дорогой', '', 'Lieber Karim — дорогой (мужчине)'],
+  herzlich: ['сердечно', '', 'herzlich — сердечно'], willkommen: ['пожаловать', '', 'Herzlich willkommen — добро пожаловать'],
+  hallo: ['привет', '', 'Hallo — привет'], 'tschüss': ['пока', '', 'Tschüss — пока'], wiedersehen: ['свидания', '', 'Auf Wiedersehen — до свидания'],
+  entschuldigung: ['извините', '', 'Entschuldigung — извините'], grüße: ['приветы', '', 'Viele Grüße — с приветом (дословно «много приветов»)'],
+  // слова-предметы
+  morgen_: ['утро', '', 'der Morgen — утро'], tag: ['день', '', 'der Tag — день'], abend: ['вечер', '', 'der Abend — вечер'], nacht: ['ночи', '', 'die Nacht — ночь'],
+  name: ['имя', '', 'der Name — имя'], nachname: ['фамилия', '', 'der Nachname — фамилия'], frau: ['госпожа', '', 'die Frau — женщина, жена; перед фамилией — госпожа'],
+  herr: ['господин', '', 'der Herr — господин'], mann: ['муж', '', 'der Mann — мужчина, муж'], familie: ['семья', '', 'die Familie — семья'],
+  vater: ['отец', '', 'der Vater — отец'], mutter: ['мать', '', 'die Mutter — мать'], eltern: ['родители', '', 'die Eltern — родители'],
+  sohn: ['сын', '', 'der Sohn — сын'], tochter: ['дочь', '', 'die Tochter — дочь'], kind: ['ребёнок', '', 'das Kind — ребёнок'], kinder: ['дети', '', 'die Kinder — дети'],
+  bruder: ['брат', '', 'der Bruder — брат'], schwester: ['сестра', '', 'die Schwester — сестра'], schwestern: ['сёстры', '', 'die Schwestern — сёстры'],
+  geschwister: ['братья и сёстры', '', 'die Geschwister — братья и сёстры'], jahre: ['лет', '', 'das Jahr — год. 30 Jahre — 30 лет'], jahren: ['года', '', 'seit drei Jahren — уже три года'],
+  sprache: ['язык', '', 'die Sprache — язык'], deutsch: ['по-немецки', '', 'Deutsch — немецкий язык, по-немецки'], englisch: ['по-английски', '', 'Englisch — английский'],
+  russisch: ['по-русски', '', 'Russisch — русский'], arabisch: ['по-арабски', '', 'Arabisch — арабский'], 'türkisch': ['по-турецки', '', 'Türkisch — турецкий'],
+  adresse: ['адрес', '', 'die Adresse — адрес'], formular: ['анкета', '', 'das Formular — анкета'], telefonnummer: ['номер телефона', '', 'die Telefonnummer — номер телефона'],
+  'straße': ['улица', '', 'die Straße — улица'], frage: ['вопрос', '', 'die Frage — вопрос'], fragen: ['вопросы', '', 'die Fragen — вопросы'],
+  stuhl: ['стул', '', 'der Stuhl — стул'], lampe: ['лампа', '', 'die Lampe — лампа'], buch: ['книга', '', 'das Buch — книга'], bild: ['картинка', '', 'das Bild — картинка'],
+  bleistift: ['карандаш', '', 'der Bleistift — карандаш'], tasche: ['сумка', '', 'die Tasche — сумка'], heft: ['тетрадь', '', 'das Heft — тетрадь'],
+  tafel: ['доска', '', 'die Tafel — доска'], 'tür': ['дверь', '', 'die Tür — дверь'], rucksack: ['рюкзак', '', 'der Rucksack — рюкзак'], kuli: ['ручка', '', 'der Kuli — ручка'],
+  blatt: ['лист', '', 'das Blatt — лист'], papier: ['бумаги', '', 'das Papier — бумага'], pause: ['перерыв', '', 'die Pause — перерыв'],
+  deutschkurs: ['курс немецкого', '', 'der Deutschkurs — курс немецкого'], 'e-mail': ['имейл', '', 'die E-Mail — электронное письмо'],
+  montag: ['понедельник', '', 'der Montag'], dienstag: ['вторник', '', 'der Dienstag'], mittwoch: ['среда', '', 'der Mittwoch'], donnerstag: ['четверг', '', 'der Donnerstag'],
+  freitag: ['пятница', '', 'der Freitag'], samstag: ['суббота', '', 'der Samstag'], sonntag: ['воскресенье', '', 'der Sonntag'], wochenende: ['выходных', '', 'das Wochenende — выходные'],
+  // имена, города, страны
+  karim: ['Карим', 'n'], ella: ['Элла', 'n'], 'krüger': ['Крюгер', 'n'], moussa: ['Мусса', 'n'], tayo: ['Тайо', 'n'], rabia: ['Рабия', 'n'], miguel: ['Мигель', 'n'],
+  ana: ['Ана', 'n'], alex: ['Алекс', 'n'], yasemin: ['Ясемин', 'n'], meyer: ['Майер', 'n'], 'müller': ['Мюллер', 'n'], henryk: ['Хенрик', 'n'], lea: ['Леа', 'n'],
+  sara: ['Сара', 'n'], rafael: ['Рафаэль', 'n'], paul: ['Пауль', 'n'],
+  polen: ['Польша', 'n'], syrien: ['Сирия', 'n'], 'türkei': ['Турция', 'n'], ukraine: ['Украина', 'n'], iran: ['Иран', 'n'], marokko: ['Марокко', 'n'], portugal: ['Португалия', 'n'],
+  deutschland: ['Германия', 'n'], 'köln': ['Кёльн', 'n'], frankfurt: ['Франкфурт', 'n'],
+  // числа
+  zwei: ['два', '', 'zwei — 2'], drei: ['три', '', 'drei — 3'], 'fünf': ['пять', '', 'fünf — 5']
+};
+// Где слово значит другое, чем обычно (по id фразы)
+const GLX = {
+  'l1.weissnicht': { es: 'это' }, 'l1.wiedersehen': { auf: 'до' }, 'l1.einbisschen': { ein: '' }, 'l1.d.sprache': { ein: '' },
+  'l2.formularaus': { aus: '(часть глагола)' }, 'l1.wieheisstfrau': { frau: 'женщина' }, 'l3.pausemachen': { machen: 'сделать' },
+  'l1.kommtnicht': { kommt: 'придёт' }, 'l3.aufdeutsch': { heißt: 'называется', deutsch: 'немецком' }
+};
+const PLURAL_NOUNS = ['kinder', 'eltern', 'schwestern', 'geschwister', 'fragen'];
+
+/* «Замена детали»: знакомая фраза (base) → в ней меняется одно место. r — простое правило после ошибки. */
+const SUBS = [
+  { id: 'heissen', base: 'l1.ichheisse', r: 'ich heiße, du heißt, er/sie heißt, Sie heißen', steps: [['Du ___ Karim?', 'heißt', 'Тебя зовут Карим?'], ['Er ___ Miguel.', 'heißt', 'Его зовут Мигель.'], ['Wie ___ Sie?', 'heißen', 'Как Вас зовут?']], opts: ['heiße', 'heißt', 'heißen'] },
+  { id: 'sein1', base: 'l1.ichbin', r: 'ich bin, du bist, er/sie ist, Sie sind', steps: [['Du ___ Tayo?', 'bist', 'Ты Тайо?'], ['Er ___ Herr Moussa.', 'ist', 'Он господин Мусса.'], ['___ Sie Frau Krüger?', 'Sind', 'Вы госпожа Крюгер?']], opts: ['bin', 'bist', 'ist', 'sind'] },
+  { id: 'kommen', base: 'l1.auspolen', r: 'ich komme, du kommst, er/sie kommt, wir/Sie kommen', steps: [['Du ___ aus Syrien.', 'kommst', 'Ты из Сирии.'], ['Er ___ aus Marokko.', 'kommt', 'Он из Марокко.'], ['Wir ___ aus Polen.', 'kommen', 'Мы из Польши.']], opts: ['komme', 'kommst', 'kommt', 'kommen'] },
+  { id: 'land', base: 'l1.tuerkei', r: 'aus der Türkei, aus der Ukraine, но aus dem Iran', steps: [['Ich komme aus ___ Ukraine.', 'der', 'Я из Украины.'], ['Ich komme aus ___ Iran.', 'dem', 'Я из Ирана.']], opts: ['der', 'dem'] },
+  { id: 'sprechen', base: 'l1.sprecherussisch', r: 'ich spreche, du sprichst, er spricht, Sie sprechen', steps: [['Du ___ Englisch.', 'sprichst', 'Ты говоришь по-английски.'], ['Er ___ Türkisch.', 'spricht', 'Он говорит по-турецки.'], ['___ Sie Deutsch?', 'Sprechen', 'Вы говорите по-немецки?']], opts: ['spreche', 'sprichst', 'spricht', 'sprechen'] },
+  { id: 'wohnen', base: 'l1.wohnein', r: 'ich wohne, du wohnst, er wohnt, wir/Sie wohnen', steps: [['Er ___ in Frankfurt.', 'wohnt', 'Он живёт во Франкфурте.'], ['Wir ___ in Köln.', 'wohnen', 'Мы живём в Кёльне.'], ['Wo ___ du?', 'wohnst', 'Где ты живёшь?']], opts: ['wohne', 'wohnst', 'wohnt', 'wohnen'] },
+  { id: 'wfrage', base: 'l1.wieheisstdu', r: 'Wie? — как, Woher? — откуда, Wo? — где, Wer? — кто', steps: [['___ kommst du?', 'Woher', 'Откуда ты?'], ['___ wohnst du?', 'Wo', 'Где ты живёшь?'], ['___ bist du?', 'Wer', 'Кто ты?']], opts: ['Wie', 'Woher', 'Wo', 'Wer'] },
+  { id: 'dirihnen', base: 'l1.wiegehtesdir', r: 'другу — dir, на «Вы» — Ihnen', steps: [['Wie geht es ___, Frau Krüger?', 'Ihnen', 'Как у Вас дела, госпожа Крюгер?'], ['Gut, danke. Und ___, Karim?', 'dir', 'Хорошо, спасибо. А у тебя, Карим?']], opts: ['dir', 'Ihnen', 'mir'] },
+  { id: 'mein', base: 'l2.meinmann', r: 'der и das → mein, die и мн. ч. → meine', steps: [['Das ist ___ Frau.', 'meine', 'Это моя жена.'], ['Das ist ___ Sohn.', 'mein', 'Это мой сын.'], ['Das sind ___ Kinder.', 'meine', 'Это мои дети.']], opts: ['mein', 'meine'] },
+  { id: 'meinheisst', base: 'l2.meinsohnheisst', r: 'der Sohn → mein Sohn, die Tochter → meine Tochter', steps: [['___ Tochter heißt Lea.', 'Meine', 'Мою дочь зовут Леа.', ['Mein', 'Meine']], ['Meine Schwester ___ Sara.', 'heißt', 'Мою сестру зовут Сара.', ['heiße', 'heißt', 'heißen']]] },
+  { id: 'alt', base: 'l2.ichbinjahre', r: 'ich bin, du bist, er/sie ist, wir sind', steps: [['Er ___ 45 Jahre alt.', 'ist', 'Ему 45 лет.'], ['Wie alt ___ du?', 'bist', 'Сколько тебе лет?'], ['Wir ___ 30 Jahre alt.', 'sind', 'Нам 30 лет.']], opts: ['bin', 'bist', 'ist', 'sind'] },
+  { id: 'haben', base: 'l2.ichhabeeinkind', r: 'ich habe, du hast, er/sie hat, wir/Sie haben', steps: [['Er ___ ein Kind.', 'hat', 'У него один ребёнок.'], ['Wir ___ zwei Kinder.', 'haben', 'У нас двое детей.'], ['___ du Kinder?', 'Hast', 'У тебя есть дети?']], opts: ['habe', 'hast', 'hat', 'haben'] },
+  { id: 'wohnstdu', base: 'l2.wowohnstdu', r: 'du wohnst, er wohnt, Sie wohnen', steps: [['Wo ___ Sie?', 'wohnen', 'Где Вы живёте?'], ['Wo ___ er?', 'wohnt', 'Где он живёт?']], opts: ['wohnst', 'wohnt', 'wohnen'] },
+  { id: 'altsie', base: 'l2.wiealtsindsie', r: 'Sie sind, du bist, er ist', steps: [['Wie alt ___ du?', 'bist', 'Сколько тебе лет?'], ['Wie alt ___ er?', 'ist', 'Сколько ему лет?']], opts: ['sind', 'bist', 'ist'] },
+  { id: 'ein', base: 'l3.dasisteinbild', r: 'der и das → ein, die → eine', steps: [['Das ist ___ Tasche.', 'eine', 'Это сумка.'], ['Das ist ___ Stuhl.', 'ein', 'Это стул.'], ['Das ist ___ Lampe.', 'eine', 'Это лампа.']], opts: ['ein', 'eine'] },
+  { id: 'kein', base: 'l3.keinbleistift', r: 'ein → kein, eine → keine', steps: [['Nein, das ist ___ Tasche.', 'keine', 'Нет, это не сумка.'], ['Nein, das ist ___ Buch.', 'kein', 'Нет, это не книга.']], opts: ['kein', 'keine'] },
+  { id: 'artikel', base: 'l3.einstuhl', r: 'ein Stuhl → der Stuhl, eine Lampe → die Lampe, ein Heft → das Heft', steps: [['Hier ist eine Lampe. ___ Lampe ist schön.', 'Die', 'Вот лампа. Лампа красивая.'], ['Hier ist ein Heft. ___ Heft ist neu.', 'Das', 'Вот тетрадь. Тетрадь новая.']], opts: ['Der', 'Die', 'Das'] },
+  { id: 'lernen', base: 'l3.lernstdu', r: 'ich lerne, du lernst, er lernt, Sie lernen', steps: [['___ er Deutsch?', 'Lernt', 'Он учит немецкий?'], ['___ Sie Deutsch?', 'Lernen', 'Вы учите немецкий?'], ['Ja, ich ___ Deutsch.', 'lerne', 'Да, я учу немецкий.']], opts: ['lerne', 'lernst', 'lernt', 'lernen'] },
+  { id: 'tag', base: 'l3.heutemontag', r: 'Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag', steps: [['Heute ist ___.', 'Freitag', 'Сегодня пятница.'], ['Heute ist ___.', 'Sonntag', 'Сегодня воскресенье.']], opts: ['Montag', 'Mittwoch', 'Freitag', 'Sonntag'] },
+  { id: 'wann', base: 'l3.gesternwar', r: 'gestern — вчера, heute — сегодня, morgen — завтра', steps: [['___ ist Samstag.', 'Morgen', 'Завтра суббота.'], ['___ ist Montag.', 'Heute', 'Сегодня понедельник.']], opts: ['Gestern', 'Heute', 'Morgen'] },
+  { id: 'verstehen', base: 'l3.verstehenicht', r: 'ich verstehe, du verstehst, er versteht', steps: [['Er ___ nicht.', 'versteht', 'Он не понимает.'], ['___ du nicht?', 'Verstehst', 'Ты не понимаешь?']], opts: ['verstehe', 'verstehst', 'versteht'] },
+  { id: 'frage', base: 'l3.ichhabefrage', r: 'ich habe, du hast, wir haben', steps: [['Wir ___ eine Frage.', 'haben', 'У нас вопрос.'], ['___ du eine Frage?', 'Hast', 'У тебя есть вопрос?']], opts: ['habe', 'hast', 'haben'] },
+  { id: 'schreiben', base: 'l3.ichschreibe', r: 'ich schreibe, er schreibt, wir schreiben', steps: [['Er ___ eine E-Mail.', 'schreibt', 'Он пишет e-mail.'], ['Wir ___ eine E-Mail.', 'schreiben', 'Мы пишем e-mail.']], opts: ['schreibe', 'schreibt', 'schreiben'] },
+  { id: 'liebe', base: 'l3.liebeana', r: 'женщине — Liebe, мужчине — Lieber', steps: [['___ Karim,', 'Lieber', 'Дорогой Карим,'], ['___ Ella,', 'Liebe', 'Дорогая Элла,']], opts: ['Liebe', 'Lieber'] },
+  { id: 'herrfrau', base: 'l1.dasistherr', r: 'Herr — господин, Frau — госпожа', steps: [['Das ist ___ Krüger.', 'Frau', 'Это госпожа Крюгер.'], ['Das ist ___ Meyer.', 'Herr', 'Это господин Майер.']], opts: ['Herr', 'Frau'] },
+  { id: 'ersie', base: 'l1.erkommt', r: 'er — он, sie — она', steps: [['___ kommt aus Portugal.', 'Sie', 'Она из Португалии.'], ['___ ist krank.', 'Er', 'Он болеет.']], opts: ['Er', 'Sie'] },
+  { id: 'pause', base: 'l3.pausejetzt', r: 'ich mache, er macht, wir machen', steps: [['Ich ___ jetzt eine Pause.', 'mache', 'Я сейчас делаю перерыв.'], ['Er ___ jetzt eine Pause.', 'macht', 'Он сейчас делает перерыв.']], opts: ['mache', 'macht', 'machen'] }
+];
+
+/* «Собери свою фразу»: ситуация по-русски, собрать из знакомых кусков. needs — что должно быть уже знакомо. */
+const MYB = [
+  { id: 'schwester', ru: 'Скажи, что твою сестру зовут Сара.', de: 'Meine Schwester heißt Sara.', needs: ['l2.meinsohnheisst', 'l2.schwester'], extra: ['Mein', 'heiße'] },
+  { id: 'woherfrau', ru: 'Спроси госпожу Крюгер, откуда она.', de: 'Woher kommen Sie, Frau Krüger?', needs: ['l1.woherkommensie', 'l1.sindsie'], extra: ['kommst', 'du'] },
+  { id: 'bruderkoeln', ru: 'Скажи, что твой брат живёт в Кёльне.', de: 'Mein Bruder wohnt in Köln.', needs: ['l2.wirwohnen', 'l2.bruder', 'l2.meinmann'], extra: ['Meine', 'wohne'] },
+  { id: 'mutterrussisch', ru: 'Скажи, что твоя мама говорит по-русски.', de: 'Meine Mutter spricht Russisch.', needs: ['l1.sprecherussisch', 'l1.erspricht', 'l2.g.meinemutter'], extra: ['Mein', 'spreche'] },
+  { id: 'zweijahre', ru: 'Скажи, что ты живёшь в Германии уже два года.', de: 'Ich wohne seit zwei Jahren in Deutschland.', needs: ['l1.seitjahren', 'l2.n2'], extra: ['drei', 'wohnt'] },
+  { id: 'hastschwester', ru: 'Спроси друга, есть ли у него сестра.', de: 'Hast du eine Schwester?', needs: ['l2.schwesterbruder', 'l3.blattpapier'], extra: ['Haben', 'ein'] },
+  { id: 'sohnfuenf', ru: 'Скажи, что твоему сыну пять лет.', de: 'Mein Sohn ist fünf Jahre alt.', needs: ['l2.tochterfuenf', 'l2.meinsohnheisst'], extra: ['Meine', 'bin'] },
+  { id: 'sprichstenglisch', ru: 'Спроси друга, говорит ли он по-английски.', de: 'Sprichst du Englisch?', needs: ['l1.sprechensieenglisch', 'l1.welchesprachedu'], extra: ['Sprechen', 'Sie'] },
+  { id: 'meinstuhl', ru: 'Скажи, что это твой стул.', de: 'Das ist mein Stuhl.', needs: ['l2.meinmann', 'l3.einstuhl'], extra: ['meine', 'ein'] },
+  { id: 'nichtmeine', ru: 'Скажи, что это не твоя сумка.', de: 'Das ist nicht meine Tasche.', needs: ['l3.nichtrichtig', 'l2.meinefrau', 'l3.keinetasche'], extra: ['keine', 'mein'] },
+  { id: 'heutefreitag', ru: 'Скажи, что сегодня пятница.', de: 'Heute ist Freitag.', needs: ['l3.heutemontag', 'l3.endlichfreitag'], extra: ['Morgen', 'war'] },
+  { id: 'morgenkein', ru: 'Скажи, что завтра нет курса немецкого.', de: 'Morgen ist kein Deutschkurs.', needs: ['l3.samstagkein', 'l3.morgennicht'], extra: ['nicht', 'keine'] },
+  { id: 'tochterlebt', ru: 'Скажи, что твоя дочь живёт в Германии.', de: 'Meine Tochter lebt in Deutschland.', needs: ['l2.sielebt', 'l2.tochterfuenf'], extra: ['Mein', 'leben'] },
+  { id: 'mirgut', ru: 'Скажи: «У меня всё хорошо, спасибо».', de: 'Mir geht es gut, danke.', needs: ['l3.mirgehtesgut', 'l1.gutdanke'], extra: ['dir', 'Ihnen'] },
+  { id: 'altbistdu', ru: 'Спроси друга, сколько ему лет.', de: 'Wie alt bist du?', needs: ['l2.wiealtsindsie', 'l1.g.bistdu'], extra: ['sind', 'Sie'] },
+  { id: 'dreikinder', ru: 'Скажи, что у вас (у тебя и жены) трое детей.', de: 'Wir haben drei Kinder.', needs: ['l2.zweikinder', 'l2.n3'], extra: ['habe', 'zwei'] },
+  { id: 'karimsyrien', ru: 'Скажи, что Карим из Сирии.', de: 'Karim kommt aus Syrien.', needs: ['l1.syrien', 'l1.erkommt'], extra: ['komme', 'der'] },
+  { id: 'wowohntherr', ru: 'Спроси, где живёт господин Мусса.', de: 'Wo wohnt Herr Moussa?', needs: ['l2.wolebter', 'l1.woistdenn', 'l2.wowohnensie'], extra: ['wohnen', 'Frau'] },
+  { id: 'verstehefrage', ru: 'Скажи, что у тебя есть вопрос: ты не понимаешь.', de: 'Ich habe eine Frage. Ich verstehe nicht.', needs: ['l3.ichhabefrage', 'l3.verstehenicht'], extra: ['hat', 'kein'] }
+];
+
+/* Подсказка произношения русскими буквами (приблизительно). Исключения — в TR_EX. */
+const TR_EX = {
+  computer: 'компьютер', handy: 'хэнди', cd: 'цэдэ', cds: 'цэдэс', 'e-mail': 'имэйл', tschüss: 'чюс', hallo: 'хало', quiz: 'квиз',
+  ich: 'ихь', nicht: 'нихьт', deutsch: 'дойч', englisch: 'энглиш', sie: 'зи', frau: 'фрау', herr: 'хэр', herren: 'хэрэн',
+  woher: 'вохер', familie: 'фамилие', familien: 'фамилиен', familienname: 'фамилиенаме', familiennamen: 'фамилиенамен', syrien: 'зюриен', ukraine: 'украине',
+  tayo: 'тайо', moussa: 'муса', miguel: 'мигель', yasemin: 'ясемин', rafael: 'рафаэль', henryk: 'хенрик', meyer: 'майер',
+  bleistift: 'блайштифт', bleistifte: 'блайштифте', verstehe: 'ферштее', verstehen: 'ферштеен', versteht: 'ферштет',
+  hausaufgabe: 'хаусауфгабе', hausaufgaben: 'хаусауфгабен', hausnummer: 'хауснумер', hausnummern: 'хауснумерн',
+  ihr: 'ир', ihre: 'ире', ihnen: 'инен', es: 'эс', ist: 'ист', und: 'унт', bin: 'бин', mein: 'майн', ein: 'айн',
+  jahre: 'яре', jahren: 'ярен', portugal: 'португаль', marokko: 'марокко', polen: 'полен', türkei: 'тюркай', iran: 'иран',
+  geht: 'гет', "geht's": 'гетс', wie: 'ви', gut: 'гут', ganz: 'ганц', so: 'зо', na: 'на', ja: 'я', ypsilon: 'ипсилон', xylophon: 'ксилофон',
+  yoga: 'йога', mäppchen: 'мэпхен', radiergummi: 'радиргуми', radiergummis: 'радиргумис', kuli: 'кули', kulis: 'кулис',
+  eltern: 'эльтерн', heute: 'хойте', übermorgen: 'юберморген', liest: 'лист', lest: 'лест', erklärt: 'эрклэрт', erklären: 'эрклэрен',
+  telefonnummer: 'телефоннумер', telefonnummern: 'телефоннумерн', handynummer: 'хэндинумер', handynummern: 'хэндинумерн',
+  wörterbuch: 'вёртербух', papier: 'папир', zettel: 'цетель', gelinski: 'гелински', jelinski: 'елински', voß: 'фоос', voss: 'фос',
+  hübner: 'хюбнер', hibner: 'хибнер', clemens: 'клеменс', clement: 'клемент', schmitt: 'шмит', schmitz: 'шмиц', igel: 'игель',
+  übungsbuch: 'юбунгсбух', kursraum: 'курсраум', schönes: 'шёнес', grüße: 'грюсе', wochenende: 'вохенэнде', salewska: 'залевска', okoye: 'окойе'
+};
+function trWord(w) {
+  const low = w.toLowerCase();
+  if (TR_EX[low]) return TR_EX[low];
+  let s = low.replace(/ss/g, 'ß').replace(/([bdfgklmnprtz])\1/g, '$1');
+  const V = 'aeiouäöüy';
+  const isV = c => c && V.includes(c);
+  let out = '';
+  let i = 0;
+  while (i < s.length) {
+    const r = s.slice(i), prev = s[i - 1], start = i === 0;
+    const m = (str, ru, n) => { if (r.startsWith(str)) { out += ru; i += n || str.length; return true; } return false; };
+    if (m('tsch', 'ч') || m('sch', 'ш') || (r.startsWith('chs') && s[i+3] !== 't' && m('chs', 'кс'))) continue;
+    if (start && (m('sp', 'шп') || m('st', 'шт'))) continue;
+    if (r.startsWith('ch')) { out += ('aou'.includes(prev) && !(s[i - 2] === 'e' && prev === 'u')) || isV(s[i + 2]) ? 'х' : 'хь'; i += 2; continue; }
+    if (/^ig$/.test(r)) { out += 'ихь'; i += 2; continue; }
+    if (m('tion', 'цион') || m('ei', 'ай') || m('ai', 'ай') || m('ey', 'ай') || m('eu', 'ой') || m('äu', 'ой') || m('au', 'ау') || m('ie', 'и')) continue;
+    if (m('aa', 'а') || m('ee', 'е') || m('oo', 'о') || m('qu', 'кв') || m('pf', 'пф') || m('ph', 'ф') || m('th', 'т') || m('ck', 'к') || m('tz', 'ц')) continue;
+    if (r.startsWith('j') && isV(s[i + 1])) { const n = s[i + 1]; out += n === 'a' ? 'я' : n === 'u' ? 'ю' : n === 'e' ? 'йе' : n === 'o' ? 'йо' : 'й'; i += 2; continue; }
+    const c = s[i], next = s[i + 1];
+    const end = i === s.length - 1;
+    switch (c) {
+      case 'a': out += 'а'; break;
+      case 'e': out += (start || isV(prev)) ? 'э' : 'е'; break;
+      case 'i': out += 'и'; break;
+      case 'o': out += 'о'; break;
+      case 'u': out += 'у'; break;
+      case 'ä': out += 'э'; break;
+      case 'ö': out += 'ё'; break;
+      case 'ü': out += 'ю'; break;
+      case 'y': out += 'ю'; break;
+      case 'b': out += end ? 'п' : 'б'; break;
+      case 'd': out += end ? 'т' : 'д'; break;
+      case 'g': out += end ? 'к' : 'г'; break;
+      case 'h': out += (isV(prev) && !start) ? '' : 'х'; break;
+      case 's': out += isV(next) ? 'з' : 'с'; break;
+      case 'ß': out += 'с'; break;
+      case 'z': out += 'ц'; break;
+      case 'v': out += 'ф'; break;
+      case 'w': out += 'в'; break;
+      case 'j': out += 'й'; break;
+      case 'x': out += 'кс'; break;
+      case 'l': out += (end || (next && !isV(next))) ? 'ль' : 'л'; break;
+      case 'c': out += 'к'; break;
+      case 'f': out += 'ф'; break; case 'k': out += 'к'; break; case 'm': out += 'м'; break; case 'n': out += 'н'; break;
+      case 'p': out += 'п'; break; case 'r': out += 'р'; break; case 't': out += 'т'; break; case 'q': out += 'к'; break;
+      default: out += c;
+    }
+    i++;
+  }
+  return out;
+}
+function translit(text) {
+  return String(text).split(/(\s+|[.,!?;:–—…]+)/).map(p => /[A-Za-zÄÖÜäöüß]/.test(p) ? trWord(p.replace(/[^A-Za-zÄÖÜäöüß'\-]/g, '')) : p).join('').replace(/\s+/g, ' ').trim();
+}
+
+
+/* ===== ЛОГИКА ПРИЛОЖЕНИЯ ===== */
+const APP_VERSION = 1;
+const STORE_KEY = 'eg-a11-progress'; // не менять: на нём держится прогресс
+// Режим просмотра (для теста): отдельное хранилище, настоящий прогресс не трогается
+const DEMO_KEY = 'eg-a11-demo', DEMO_FLAG = 'eg-a11-demo-on';
+let DEMO = false; try { DEMO = localStorage.getItem(DEMO_FLAG) === '1'; } catch (e) { }
+const storeKey = () => DEMO ? DEMO_KEY : STORE_KEY;
+const MIN = 60000, DAY = 86400000;
+const $ = s => document.querySelector(s);
+const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const pick = a => a[Math.floor(Math.random() * a.length)];
+const todayStr = (d = new Date()) => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+
+/* ---------- хранение ---------- */
+function freshState() {
+  return { v: APP_VERSION, it: {}, tags: {}, days: [], dose: null, easy: false, hist: [], px: {}, lastOpen: null,
+    set: { goal: 4, rate: 0.8, exam: '' }, st: { doses: 0, ok: 0, all: 0 } };
+}
+let S = freshState();
+function load() {
+  try { const raw = localStorage.getItem(storeKey()); if (raw) { const d = JSON.parse(raw); if (d && d.it) S = Object.assign(freshState(), d, { set: Object.assign(freshState().set, d.set || {}) }); } } catch (e) { }
+}
+function save() { try { localStorage.setItem(storeKey(), JSON.stringify(S)); } catch (e) { } }
+
+/* ---------- элементы и навыки ---------- */
+const SKILLS_BY_KIND = { P: ['hear', 'recall', 'speak'], W: ['hear', 'recall', 'speak'], G: ['recall'], O: ['recall', 'speak'], N: ['hear', 'recall', 'speak'], L: ['hear', 'speak'], S: ['hear'], C: ['hear'], SP: ['hear'], D: ['hear', 'speak'] };
+const SKILL_RU = { hear: 'понимаю на слух', recall: 'вспоминаю', speak: 'говорю' };
+const skillsOf = it => SKILLS_BY_KIND[it.k];
+const ist = id => S.it[id] || (S.it[id] = { s: {} });
+const sk = (id, skill) => (S.it[id] && S.it[id].s[skill]) || null; // [reps, ivlDays, ease, due, lapses]
+function unlock(id, skill) { const o = ist(id); if (!o.s[skill]) o.s[skill] = [0, 0, 2.5, Date.now(), 0]; }
+const introduced = id => !!(S.it[id] && S.it[id].in);
+function strength(id) { const o = S.it[id]; if (!o) return 0; return Object.values(o.s).reduce((a, x) => a + x[0], 0); }
+function known(id) { const it = ITEMS[id]; const x = sk(id, skillsOf(it)[0]); return !!x && x[0] >= 2 && x[1] > 0; }
+function topicDone(t) { if (!t.items.every(introduced)) return false; return t.items.filter(known).length >= Math.ceil(t.items.length * 0.8); }
+function currentTopicIdx() { for (let i = 0; i < TOPICS.length; i++) if (!topicDone(TOPICS[i])) return i; return TOPICS.length; }
+function topicState(i) {
+  const cur = currentTopicIdx(); const t = TOPICS[i];
+  if (topicDone(t)) return 'done';
+  if (i === cur) return 'cur';
+  if (i === cur + 1) return 'next';
+  if (t.items.some(introduced)) return 'cur';
+  return 'fog';
+}
+function hintLevel(id) { const s = strength(id); return s < 3 ? 0 : s < 6 ? 1 : 2; } // 0: всё видно, 1: бледно, 2: спрятано
+
+// Хороший темп: в двух последних дозах вместе ≥85% верных → до 4 новых. Иначе 2, после тяжёлой дозы 1.
+function goodPace() {
+  const h = (S.hist || []).slice(-2); if (h.length < 2) return false;
+  const n = h.reduce((a, x) => a + x[1], 0), ok = h.reduce((a, x) => a + x[0], 0);
+  return n > 0 && ok / n >= 0.85;
+}
+function newPerDose() {
+  if (S.easy) return 1;
+  let base = goodPace() ? 4 : 2;
+  if (S.set.exam) {
+    const days = Math.max(1, Math.round((new Date(S.set.exam) - Date.now()) / DAY) - 14);
+    const left = Object.keys(ITEMS).filter(id => !introduced(id)).length;
+    base = Math.max(base, Math.min(3, Math.ceil(left / days)));
+  }
+  return base;
+}
+/* Пачки: мелкие однотипные элементы (буквы, звуки, числа, слоги, дни) вводятся одной карточкой-таблицей по 4–6 штук.
+   Пачки считаются из данных, id элементов не меняются. */
+const BATCH_OF = {};
+(function makeBatches() {
+  const ok = it => ['L', 'N', 'C'].includes(it.k) || (it.k === 'W' && ['l3.woche', 'l3.tage'].includes(it.t));
+  for (const tp of TOPICS) {
+    let run = [];
+    const flush = () => {
+      if (run.length >= 4) {
+        const k = Math.ceil(run.length / 6); let i = 0;
+        for (let c = 0; c < k; c++) { const size = Math.floor(run.length / k) + (c < run.length % k ? 1 : 0); const g = run.slice(i, i + size); i += size; g.forEach(id => BATCH_OF[id] = g); }
+      }
+      run = [];
+    };
+    for (const id of tp.items) { const it = ITEMS[id]; if (ok(it) && (!run.length || ITEMS[run[0]].k === it.k)) run.push(id); else { flush(); if (ok(it)) run.push(id); } }
+    flush();
+  }
+})();
+const batchLeft = id => BATCH_OF[id] ? BATCH_OF[id].filter(x => !introduced(x)) : [id];
+// Новые «единицы»: обычный элемент стоит 1, пачка стоит 2 (за дозу не больше 1 пачки, при хорошем темпе — 2).
+function nextNewUnits(budget) {
+  const out = []; const cur = currentTopicIdx(); const taken = new Set(); let left = budget;
+  if (cur >= TOPICS.length) return out;
+  for (let i = 0; i <= cur && left > 0; i++) for (const id of TOPICS[i].items) {
+    if (introduced(id) || taken.has(id) || left <= 0) continue;
+    const grp = batchLeft(id); const batch = grp.length > 1; const cost = batch ? 2 : 1;
+    if (cost > left && out.length) { left = 0; break; }
+    grp.forEach(x => taken.add(x)); out.push({ id, batch }); left -= cost;
+  }
+  return out;
+}
+function nextNewItems(n) { return nextNewUnits(n).map(u => u.id); }
+function introTask(id) {
+  const tp = TOPICS.find(x => x.id === ITEMS[id].t); const first = !tp.items.some(introduced);
+  const grp = batchLeft(id);
+  return grp.length > 1 ? { id: grp[0], ids: grp, type: 'intro', firstOfTopic: first } : { id, type: 'intro', firstOfTopic: first };
+}
+
+/* ---------- интервальное повторение ---------- */
+function srsUpdate(id, skill, ok, quality, implicit) {
+  unlock(id, skill); const x = S.it[id].s[skill]; const now = Date.now();
+  if (ok && !implicit) { // сказал или вспомнил → значит, и узнаёт: просроченные навыки пониже засчитываем
+    const sks = skillsOf(ITEMS[id]); sks.slice(0, sks.indexOf(skill)).forEach(l => { const y = sk(id, l); if (y && y[3] <= now) srsUpdate(id, l, true, quality, true); });
+  }
+  if (ok) {
+    const early = x[1] >= 1 && x[3] > now + DAY / 2;
+    if (!early) {
+      if (x[1] === 0) x[1] = 10 * MIN / DAY; else if (x[1] < 1) x[1] = 1; else x[1] = Math.round(x[1] * x[2] * 10) / 10;
+      if (quality === 2) x[2] = Math.min(3, x[2] + 0.05); else if (quality === 1) x[2] = Math.max(1.3, x[2] - 0.05);
+      x[3] = now + x[1] * DAY;
+    }
+    x[0]++;
+    const sks = skillsOf(ITEMS[id]); const pos = sks.indexOf(skill);
+    if (pos >= 0 && pos < sks.length - 1 && x[0] >= 2) unlock(id, sks[pos + 1]); // новичку: следующий навык только после 2 успехов
+  } else {
+    x[4]++; x[2] = Math.max(1.3, x[2] - 0.2); x[1] = 0; x[3] = now;
+  }
+}
+function tagUpdate(tags, ok) {
+  (tags || []).forEach(t => {
+    const x = S.tags[t] || (S.tags[t] = [0, 0, 0]); // [вес, ошибок, верно]
+    if (ok) { x[0] = Math.round(x[0] * 0.85 * 1000) / 1000; x[2]++; } else { x[0] = Math.round((x[0] * 0.7 + 0.3) * 1000) / 1000; x[1]++; }
+  });
+}
+const weakTags = () => Object.entries(S.tags).filter(([t, x]) => x[0] > 0.25 && TAGS[t]).sort((a, b) => b[1][0] - a[1][0]).map(e => e[0]);
+const itemTags = it => it.tags && it.tags.length ? it.tags : it.k === 'W' && /^(der|die|das) /.test(it.de) ? ['art'] : [];
+
+/* ---------- задания ---------- */
+function sameKindPool(it, field) {
+  const pool = Object.values(ITEMS).filter(o => o.id !== it.id && o.k === it.k && o[field] && o[field] !== it[field]);
+  const near = pool.filter(o => o.t === it.t || introduced(o.id));
+  return near.length >= 3 ? near : pool;
+}
+function distractors(it, field, n) {
+  const pool = shuffle(sameKindPool(it, field)); const out = []; const seen = new Set([it[field]]);
+  for (const o of pool) { if (!seen.has(o[field])) { seen.add(o[field]); out.push(o[field]); } if (out.length >= n) break; }
+  return out;
+}
+const words = s => s.split(/\s+/).filter(Boolean);
+function numDistr(n) {
+  const c = new Set(); const cand = [n + 10, n - 10, n + 1, n - 1, n + 2, n - 2, n * 10, Math.floor(n / 10), (n % 10) * 10 + Math.floor(n / 10)];
+  if (n >= 13 && n <= 19) cand.unshift((n - 10) * 10); if (n % 10 === 0 && n >= 30 && n <= 90) cand.unshift(n / 10 + 10);
+  for (const x of cand) if (x >= 0 && x <= 100 && x !== n) c.add(x);
+  return shuffle([...c]).slice(0, 3);
+}
+function lvl(id, skill) { const x = sk(id, skill); return x ? x[0] : 0; }
+
+function makeTask(id, skill, easy) {
+  const it = ITEMS[id]; const r = easy ? 0 : lvl(id, skill); const T = { id, skill };
+  const opt4 = (correct, field) => shuffle([correct, ...distractors(it, field, 3)]);
+  switch (it.k) {
+    case 'P': case 'W': {
+      const isNoun = it.k === 'W' && /^(der|die|das) /.test(it.de);
+      const multi = words(it.de).length >= 2 && words(it.de).length <= 9 && !/ – /.test(it.de);
+      if (skill === 'hear') {
+        if (r >= 2 && multi) return { ...T, type: 'listenBuild' };
+        return { ...T, type: 'listenMeaning', opts: opt4(it.ru, 'ru'), ans: it.ru, showText: r < 2 };
+      }
+      if (skill === 'recall') {
+        if (isNoun && r >= 1 && Math.random() < 0.5) return { ...T, type: 'article', opts: ['der', 'die', 'das'], ans: it.de.split(' ')[0] };
+        if (r >= 2 && multi) return { ...T, type: 'build' };
+        return { ...T, type: 'chooseDe', opts: opt4(it.de, 'de'), ans: it.de };
+      }
+      return { ...T, type: r >= 1 ? 'say' : 'shadow' };
+    }
+    case 'G': return { ...T, type: 'gap', opts: shuffle(it.opts), ans: it.ans };
+    case 'O':
+      if (skill === 'recall') return r >= 2 ? { ...T, type: 'build' } : { ...T, type: 'order', opts: shuffle([it.de, ...it.wrong]), ans: it.de };
+      return { ...T, type: r >= 1 ? 'say' : 'shadow' };
+    case 'N':
+      if (skill === 'hear') return r >= 2 ? { ...T, type: 'numType', ans: String(it.n) } : { ...T, type: 'numChoose', opts: shuffle([it.n, ...numDistr(it.n)]).map(String), ans: String(it.n) };
+      if (skill === 'recall') return { ...T, type: 'chooseDe', opts: opt4(it.de, 'de'), ans: it.de };
+      return { ...T, type: r >= 1 ? 'say' : 'shadow' };
+    case 'L': {
+      if (skill === 'speak') return { ...T, type: 'shadow' };
+      const others = TOPICS.find(t => t.id === it.t).items.map(x => ITEMS[x].ch).filter(c => c !== it.ch);
+      return { ...T, type: 'letter', opts: shuffle([it.ch, ...shuffle(others).slice(0, 3)]), ans: it.ch };
+    }
+    case 'S': { const target = Math.random() < 0.5 ? it.a : it.b; return { ...T, type: 'pair', target, opts: [it.a, it.b], ans: target }; }
+    case 'C': return { ...T, type: 'classify', opts: it.opts.slice(), ans: it.ans };
+    case 'SP':
+      if (r >= 2) return { ...T, type: 'spellType', ans: it.de };
+      return { ...T, type: 'spellChoose', opts: shuffle([it.de, ...distractors(it, 'de', 3)]), ans: it.de };
+    case 'D':
+      if (skill === 'hear') return { ...T, type: 'dialog', opts: shuffle([it.a, ...it.wrong]), ans: it.a };
+      return { ...T, type: 'dialogSay' };
+  }
+}
+const TYPE_GROUP = t => ({ listenMeaning: 'listen', listenBuild: 'build', build: 'build', chooseDe: 'choose', article: 'gap', gap: 'gap', say: 'speak', shadow: 'speak', dialogSay: 'speak', order: 'choose', numChoose: 'listen', numType: 'type', letter: 'listen', pair: 'listen', classify: 'listen', spellChoose: 'listen', spellType: 'type', dialog: 'choose', sub: 'gap', fam: 'choose', mybuild: 'build', intro: 'intro', topic: 'intro' }[t] || t);
+
+/* ---------- сборка дозы ---------- */
+function buildDose(opts) {
+  opts = opts || {};
+  const easy = !!S.easy;
+  const size = easy ? 8 : 9;
+  const plan = [];
+  if (opts.tag) {
+    for (let i = 0; i < 8; i++) plan.push({ kind: 'weak', tag: opts.tag });
+    return { plan, idx: 0, tasks: [], res: [], combo: 0, extra: 0, tagOnly: opts.tag, started: Date.now() };
+  }
+  const anyUnlocked = Object.values(S.it).some(o => Object.keys(o.s).length);
+  const units = nextNewUnits(Math.max(1, newPerDose()));
+  // пачка занимает два места: знакомство + лишнее закрепление
+  const news = []; units.forEach(u => { news.push({ id: u.id }); if (u.batch) news.push({ id: u.id, extra: true }); });
+  const weak = weakTags().length > 0;
+  // каркас: R = повтор, N = новое, F = закрепление нового, W = слабое место
+  let tpl;
+  if (news.length >= 4) tpl = ['N0', 'R', 'F0', 'N1', 'R', 'F1', 'N2', 'F2', 'N3', 'F3'];
+  else if (news.length === 3) tpl = ['R', 'N0', 'R', 'F0', 'N1', 'F1', 'R', 'N2', 'R', 'F2'];
+  else if (news.length === 2) tpl = ['R', 'N0', 'R', 'F0', 'N1', 'R', 'F1', weak ? 'W' : 'R', 'R'];
+  else if (news.length === 1) tpl = ['R', 'N0', 'R', 'F0', 'R', weak ? 'W' : 'R', 'R', 'F0b', 'R'];
+  else tpl = ['R', 'R', weak ? 'W' : 'R', 'R', 'R', 'R', 'R', weak ? 'W' : 'R', 'R'];
+  if (!anyUnlocked) tpl = tpl.filter((x, i) => i > 0 || x !== 'R');
+  if (news.length < 3) tpl = tpl.slice(0, size);
+  // разбор фраз: «Замена детали», «Семья фраз», «Собери свою фразу» — вместо 1–2 повторов
+  if (pxList().some(x => pxDue(x.key))) {
+    const rIdx = tpl.map((x, i) => x === 'R' ? i : -1).filter(i => i > 0);
+    if (rIdx.length >= 2) tpl[rIdx[rIdx.length - 1]] = 'X';
+    if (!news.length && rIdx.length >= 4) tpl[rIdx[1]] = 'X';
+  }
+  for (const x of tpl) {
+    const u = news[+x[1]];
+    if (x === 'R') plan.push({ kind: 'review' });
+    else if (x === 'X') plan.push({ kind: 'px' });
+    else if (x === 'W') plan.push({ kind: 'weak' });
+    else if (x[0] === 'N') plan.push(u && u.extra ? { kind: 'follow', id: u.id } : { kind: 'new', id: u && u.id });
+    else if (x[0] === 'F') plan.push({ kind: 'follow', id: u && u.id });
+  }
+  return { plan: plan.filter(p => !(p.kind === 'new' || p.kind === 'follow') || p.id), idx: 0, tasks: [], res: [], combo: 0, extra: 0, easy, started: Date.now() };
+}
+function candidates() {
+  const out = []; const now = Date.now();
+  for (const [id, o] of Object.entries(S.it)) { if (!ITEMS[id] || !o.in) continue; for (const [skill, x] of Object.entries(o.s)) out.push({ id, skill, x, due: x[3] <= now }); }
+  return out;
+}
+function recentIds(d, n) { return d.tasks.slice(-n).map(t => t && t.id); }
+let GATE_MAX = 4; // сколько повторов за дозу отдаём текущей теме, остальное — старому материалу
+function chooseReview(d) {
+  const rec = recentIds(d, 2); const lastTypes = d.tasks.slice(-2).map(t => TYPE_GROUP(t.type));
+  const usedThisDose = new Set(d.tasks.map(t => t.id + '|' + t.skill));
+  let c = candidates().filter(c => !rec.includes(c.id));
+  if (!c.length) c = candidates();
+  if (!c.length) return null;
+  // сначала то, что держит текущую тему: так следующая тема открывается быстрее
+  const ct = TOPICS[currentTopicIdx()]; const gate = new Set(ct ? ct.items.filter(id => introduced(id) && !known(id)) : []);
+  const gateOn = (d.gateN || 0) < GATE_MAX;
+  c.forEach(o => { o.gate = gateOn && o.due && gate.has(o.id) && o.skill === skillsOf(ITEMS[o.id])[0]; o.score = (o.gate ? -100 : 0) + (o.due ? 0 : 1000) + (usedThisDose.has(o.id + '|' + o.skill) ? 500 : 0) - o.x[4] * 5 + o.x[0] * 3 + (o.due ? (o.x[3] - Date.now()) / DAY : (o.x[3] - Date.now()) / DAY / 10) + Math.random() * 2; });
+  c.sort((a, b) => a.score - b.score);
+  const take = o => { if (o.gate) d.gateN = (d.gateN || 0) + 1; return makeTask(o.id, o.skill, d.easy); };
+  for (const o of c.slice(0, 8)) { const t = makeTask(o.id, o.skill, d.easy); if (!(lastTypes.length === 2 && lastTypes[0] === lastTypes[1] && TYPE_GROUP(t.type) === lastTypes[0])) { if (o.gate) d.gateN = (d.gateN || 0) + 1; return t; } }
+  return take(c[0]);
+}
+function chooseWeak(d, tag) {
+  const tags = tag ? [tag] : weakTags(); if (!tags.length) return null;
+  const tg = tag || pick(tags.slice(0, 3));
+  const rec = recentIds(d, 1);
+  const c = candidates().filter(o => itemTags(ITEMS[o.id]).includes(tg) && !rec.includes(o.id));
+  if (!c.length) return null;
+  c.sort((a, b) => (b.x[4] - a.x[4]) + (Math.random() - 0.5) * 2);
+  const o = c[0]; const sks = skillsOf(ITEMS[o.id]);
+  const skill = sks.includes('recall') && sk(o.id, 'recall') ? 'recall' : o.skill;
+  return makeTask(o.id, skill, d.easy);
+}
+function resolveSlot(d, slot) {
+  if (slot.task) return slot.task;
+  let t = null;
+  if (slot.kind === 'new') {
+    if (!introduced(slot.id)) t = introTask(slot.id);
+    else t = chooseReview(d);
+  } else if (slot.kind === 'follow') {
+    let id = slot.id;
+    if (BATCH_OF[id]) { // закрепление пачки: каждый раз другой элемент из неё
+      d.fused = d.fused || []; const pool = BATCH_OF[id].filter(x => introduced(x) && !d.fused.includes(x));
+      const free = pool.filter(x => !recentIds(d, 1).includes(x));
+      if (pool.length) { id = pick(free.length ? free : pool); d.fused.push(id); }
+    }
+    const s0 = skillsOf(ITEMS[id])[0];
+    t = introduced(id) ? makeTask(id, s0, true) : chooseReview(d);
+    if (slot.kind === 'follow' && t && t.id === id && d.tasks.length && d.tasks[d.tasks.length - 1].id === id) t = chooseReview(d) || t;
+  } else if (slot.kind === 'weak') t = chooseWeak(d, slot.tag) || (slot.tag ? null : chooseReview(d));
+  else if (slot.kind === 'repeat') t = makeTask(slot.id, slot.skill, true);
+  else if (slot.kind === 'px') t = choosePx(d) || chooseReview(d);
+  else if (slot.kind === 'pxkey') t = makePx(slot.key) || chooseReview(d);
+  else t = chooseReview(d);
+  if (!t) { const n = nextNewItems(2)[0]; if (n) t = introTask(n); }
+  slot.task = t; return t;
+}
+
+/* ---------- звук: голос, сигналы, запись ---------- */
+let VOICE = null;
+function pickVoice() {
+  try { const vs = speechSynthesis.getVoices(); VOICE = vs.find(v => /de[-_]DE/i.test(v.lang) && /Anna|Helena|Google|Petra|Markus/i.test(v.name)) || vs.find(v => /de[-_]DE/i.test(v.lang)) || vs.find(v => /^de/i.test(v.lang)) || null; } catch (e) { }
+}
+try { speechSynthesis.onvoiceschanged = pickVoice; pickVoice(); } catch (e) { }
+function speak(text, slow) {
+  try {
+    if (!('speechSynthesis' in window)) return;
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(String(text).replace(/___/g, '…'));
+    u.lang = 'de-DE'; if (VOICE) u.voice = VOICE; u.rate = slow ? 0.55 : S.set.rate;
+    speechSynthesis.speak(u);
+  } catch (e) { }
+}
+let AC = null;
+function beep(kind) {
+  try {
+    AC = AC || new (window.AudioContext || window.webkitAudioContext)();
+    const seq = kind === 'ok' ? [[660, 0], [880, 0.09]] : kind === 'win' ? [[523, 0], [659, 0.1], [784, 0.2], [1046, 0.3]] : [[330, 0], [294, 0.12]];
+    seq.forEach(([f, t]) => {
+      const o = AC.createOscillator(), g = AC.createGain(); o.type = 'sine'; o.frequency.value = f;
+      g.gain.setValueAtTime(0.0001, AC.currentTime + t); g.gain.exponentialRampToValueAtTime(kind === 'bad' ? 0.06 : 0.12, AC.currentTime + t + 0.02);
+      g.gain.exponentialRampToValueAtTime(0.0001, AC.currentTime + t + 0.22); o.connect(g); g.connect(AC.destination); o.start(AC.currentTime + t); o.stop(AC.currentTime + t + 0.25);
+    });
+  } catch (e) { }
+}
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+let REC = null, MEDIA = null, CHUNKS = [], RECURL = null;
+function listen(onResult, onFail) {
+  if (!SR) return onFail('nosr');
+  try {
+    REC = new SR(); REC.lang = 'de-DE'; REC.interimResults = false; REC.maxAlternatives = 3;
+    let done = false; const fin = (f, x) => { if (done) return; done = true; clearTimeout(to); f(x); };
+    REC.onresult = e => { const alts = []; for (let i = 0; i < e.results[0].length; i++) alts.push(e.results[0][i].transcript); fin(onResult, alts); };
+    REC.onerror = e => fin(onFail, e.error || 'err');
+    REC.onend = () => fin(onFail, 'nomatch');
+    const to = setTimeout(() => { try { REC.stop(); } catch (e) { } fin(onFail, 'timeout'); }, 8000);
+    REC.start();
+  } catch (e) { onFail('err'); }
+}
+async function recToggle(btn) {
+  try {
+    if (MEDIA && MEDIA.state === 'recording') { MEDIA.stop(); return; }
+    const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+    CHUNKS = []; MEDIA = new MediaRecorder(stream);
+    MEDIA.ondataavailable = e => CHUNKS.push(e.data);
+    MEDIA.onstop = () => {
+      stream.getTracks().forEach(t => t.stop());
+      if (RECURL) URL.revokeObjectURL(RECURL);
+      RECURL = URL.createObjectURL(new Blob(CHUNKS, { type: MEDIA.mimeType || 'audio/mp4' }));
+      btn.textContent = '🎙 Записать ещё'; const p = $('#playrec'); if (p) { p.hidden = false; }
+    };
+    MEDIA.start(); btn.textContent = '⏹ Стоп';
+  } catch (e) { btn.textContent = '🎙 Микрофон недоступен'; btn.disabled = true; }
+}
+function playRec() { try { if (RECURL) new Audio(RECURL).play(); } catch (e) { } }
+const norm = s => String(s).toLowerCase().replace(/ß/g, 'ss').replace(/[.,!?;:'"«»–—-]/g, ' ').replace(/\s+/g, ' ').trim();
+function lev(a, b) { const m = a.length, n = b.length; if (!m) return n; if (!n) return m; let p = Array.from({ length: n + 1 }, (_, j) => j); for (let i = 1; i <= m; i++) { const c = [i]; for (let j = 1; j <= n; j++) c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); p = c; } return p[n]; }
+function similarity(alts, target, extra) {
+  const t = norm(target); let best = 0;
+  for (const a of alts) { for (const tt of [t, ...(extra || []).map(norm)]) { const x = norm(a); const s = 1 - lev(x, tt) / Math.max(x.length, tt.length, 1); if (s > best) best = s; } }
+  return best;
+}
+
+/* ---------- экраны ---------- */
+const PRAISE = ['Отлично!', 'Верно!', 'Супер!', 'Да! 👍', 'Молодец!', 'Так держать!', 'Точно!'];
+const SOFT = ['Ничего страшного! Повторим чуть позже 👍', 'Почти! Вернёмся к этому в конце.', 'Ошибаться — нормально. Повторим 🙂', 'Хорошая попытка! Ещё раз в конце дозы.'];
+let screen = 'home', DOSE = null, TASK = null, ANSWERED = false, BUILT = [];
+
+function render(html) { $('#app').innerHTML = html; window.scrollTo(0, 0); }
+function weekDots() {
+  const now = new Date(); const dow = (now.getDay() + 6) % 7; const mon = new Date(now); mon.setDate(now.getDate() - dow);
+  const days = []; for (let i = 0; i < 7; i++) { const d = new Date(mon); d.setDate(mon.getDate() + i); days.push(todayStr(d)); }
+  const done = days.filter(d => S.days.includes(d)).length; const goal = S.set.goal;
+  let dots = ''; for (let i = 0; i < Math.max(goal, done); i++) dots += `<span class="dot ${i < done ? 'on' : ''}"></span>`;
+  return { html: `<div class="week"><div class="dots">${dots}</div><div class="muted">${done >= goal ? 'Цель недели выполнена 🎉' : 'Цель недели: ' + done + ' из ' + goal + ' дней'}</div></div>`, done };
+}
+function demoState() {
+  const st = freshState(); const now = Date.now(); const r = n => Math.floor(Math.random() * n);
+  for (const id of Object.keys(ITEMS)) { const o = st.it[id] = { in: now - DAY, s: {} }; skillsOf(ITEMS[id]).forEach(sk => o.s[sk] = [r(4), 1, 2.5, now - r(3) * DAY, r(2)]); }
+  ['art', 'pos2', 'umlaut', 'laenge'].forEach(t => { if (TAGS[t]) st.tags[t] = [0.5, 2, 3]; });
+  st.days = [todayStr(new Date(now - DAY)), todayStr(new Date(now - 3 * DAY))];
+  return st;
+}
+function setDemo(on) {
+  save(); DEMO = on; try { localStorage.setItem(DEMO_FLAG, on ? '1' : '0'); } catch (e) { }
+  S = freshState(); DOSE = null; load();
+  if (on && !Object.keys(S.it).length) { S = demoState(); save(); }
+  home();
+}
+function tryTopic(i) { // доза из одной темы: знакомство + разные задания по всем навыкам
+  const t = TOPICS[i]; const first = t.items[0];
+  const intro = BATCH_OF[first] ? { id: first, ids: BATCH_OF[first], type: 'intro', firstOfTopic: true } : { id: first, type: 'intro', firstOfTopic: true };
+  const all = []; t.items.forEach(id => skillsOf(ITEMS[id]).forEach(sk => { unlock(id, sk); all.push([id, sk]); }));
+  const pickd = shuffle(all).slice(0, 9).map(([id, sk]) => ({ kind: 'review', task: makeTask(id, sk, Math.random() < 0.4) }));
+  // разбор фраз этой темы (в режиме просмотра — сразу, без ожидания)
+  const pxs = shuffle([...SUBS.filter(x => t.items.includes(x.base)).map(x => 'sub.' + x.id), ...MYB.filter(m => m.needs.some(n => t.items.includes(n))).map(m => 'my.' + m.id)]).slice(0, 3).map(makePx).filter(Boolean);
+  pxs.forEach((task, k) => pickd.splice(2 + k * 3, 0, { kind: 'px', task }));
+  DOSE = S.dose = { plan: [{ kind: 'new', task: intro }, ...pickd], idx: 0, tasks: [], res: [], combo: 0, extra: 0, started: Date.now() };
+  save(); speakUnlock(); showTask();
+}
+function home() {
+  screen = 'home'; DOSE = S.dose;
+  const w = weekDots();
+  const resume = DOSE && DOSE.idx > 0 && DOSE.idx < DOSE.plan.length;
+  const allDone = currentTopicIdx() >= TOPICS.length;
+  render(`<div class="home">
+    <div class="brand">Deutsch <b>A1</b></div>
+    ${DEMO ? '<button class="peek center" data-act="settings">🧪 Режим просмотра. Настоящий прогресс не трогается</button>' : ''}
+    ${w.html}
+    <button class="go" data-act="go" id="go">${resume ? 'Продолжить' : 'Поехали'}<small>${resume ? 'с того же места' : '≈ 3 минуты'}</small></button>
+    ${S.easy ? '<div class="muted center">Сегодня полегче 🙂</div>' : ''}
+    ${allDone ? '<div class="muted center">Все темы этой версии открыты. Повторяем!</div>' : ''}
+    <nav class="bottom"><button data-act="map" aria-label="Карта">🗺<span>Карта</span></button><button data-act="weak" aria-label="Слабые места">🎯<span>Слабые места</span></button><button data-act="settings" aria-label="Настройки">⚙️<span>Настройки</span></button></nav>
+  </div>`);
+}
+function startDose(opts) {
+  if (!opts && S.dose && S.dose.idx < S.dose.plan.length) DOSE = S.dose;
+  else { DOSE = buildDose(opts); S.dose = DOSE; save(); }
+  speakUnlock();
+  showTask();
+}
+function speakUnlock() { try { const u = new SpeechSynthesisUtterance(' '); u.volume = 0; speechSynthesis.speak(u); } catch (e) { } try { AC = AC || new (window.AudioContext || window.webkitAudioContext)(); if (AC.state === 'suspended') AC.resume(); } catch (e) { } }
+
+function header() {
+  const total = DOSE.plan.length; const pct = Math.round(DOSE.idx / total * 100);
+  return `<div class="top"><button class="x" data-act="home" aria-label="Выйти">✕</button><div class="bar"><i style="width:${pct}%"></i></div><div class="combo" id="combo">${DOSE.combo >= 3 ? '🔥' + DOSE.combo : ''}</div></div>`;
+}
+const audioBtns = (txt, big) => `<div class="audio${big ? ' big' : ''}"><button data-act="play" data-say="${esc(txt)}" aria-label="Послушать">🔊</button><button data-act="slow" data-say="${esc(txt)}" aria-label="Медленно">🐢</button></div>`;
+function hintBlock(id, de, ru, opt) {
+  const h = hintLevel(id); opt = opt || {};
+  const tr = `<div class="tr">[${esc(opt.tr || translit(de))}]</div>`;
+  const rr = ru ? `<div class="ru">${esc(ru)}</div>` : '';
+  if (h === 0) return tr + rr;
+  if (h === 1) return `<div class="fade">${tr}${rr}</div>`;
+  return `<button class="peek" data-act="peek">👁 подсказка</button><div class="hid" hidden>${tr}${rr}</div>`;
+}
+function optsHtml(opts, cls) { return `<div class="opts ${cls || ''}">${opts.map((o, i) => `<button class="opt" data-act="opt" data-v="${esc(o)}"><span class="k">${i + 1}</span>${esc(o)}</button>`).join('')}</div>`; }
+const sayOf = it => it.k === 'G' ? it.de.replace('___', it.ans) : it.k === 'N' ? it.de : it.k === 'L' ? it.say : it.k === 'D' ? it.q : it.de;
+
+function showTask() {
+  screen = 'task'; ANSWERED = false; BUILT = [];
+  if (DOSE.idx >= DOSE.plan.length) return finishDose();
+  const t = resolveSlot(DOSE, DOSE.plan[DOSE.idx]);
+  if (!t) { DOSE.idx++; return showTask(); }
+  TASK = t; if (!DOSE.tasks[DOSE.idx]) DOSE.tasks[DOSE.idx] = t; save();
+  const it = ITEMS[t.id];
+  let body = '', autoplay = null;
+  switch (t.type) {
+    case 'intro': body = introHtml(it, t); autoplay = t.ids ? null : it.k === 'S' ? null : it.k === 'SP' ? spelled(it.de) : it.k === 'D' ? it.q : sayOf(it); break;
+    case 'listenMeaning':
+      body = `<p class="q">Послушай. Что это значит?</p>${audioBtns(it.de, 1)}${t.showText && hintLevel(it.id) < 2 ? `<div class="de">${phraseKind(it) ? colorDe(it.de, it.id) : esc(it.de)}</div>${hintLevel(it.id) === 0 ? `<div class="tr">[${esc(translit(it.de))}]</div>` : ''}` : ''}${optsHtml(t.opts)}`;
+      autoplay = it.de; break;
+    case 'chooseDe': body = `<p class="q">Как сказать по-немецки?</p><div class="prompt">${esc(it.k === 'N' ? it.n : it.ru)}</div>${optsHtml(t.opts, 'de-opts')}`; break;
+    case 'article': body = `<p class="q">der, die или das?</p><div class="de">… ${esc(it.de.split(' ').slice(1).join(' '))}</div><div class="ru">${esc(it.ru)}</div>${optsHtml(t.opts, 'row')}`; break;
+    case 'build': case 'listenBuild': {
+      const toks = words(it.de); t.tiles = t.tiles || shuffle(toks.map((w, i) => ({ w, i })));
+      if (t.tiles.map(x => x.w).join(' ') === it.de && toks.length > 1) t.tiles = t.tiles.slice(1).concat(t.tiles[0]);
+      body = t.type === 'build' ? `<p class="q">Собери по-немецки:</p><div class="prompt">${esc(it.ru)}</div>` : `<p class="q">Послушай и собери:</p>${audioBtns(it.de, 1)}${hintLevel(it.id) < 2 ? `<div class="ru">${esc(it.ru)}</div>` : ''}`;
+      body += `<div class="answer" id="ansline"></div><div class="tiles" id="tiles">${t.tiles.map((x, k) => `<button class="tile" data-act="tile" data-k="${k}">${esc(x.w)}</button>`).join('')}</div><button class="main" data-act="check" id="check" disabled>Проверить</button>`;
+      if (t.type === 'listenBuild') autoplay = it.de; break;
+    }
+    case 'gap': body = `<p class="q">Выбери нужное слово</p><div class="de gapline">${esc(it.de).replace('___', '<span class="gapbox">___</span>')}</div><div class="ru">${esc(it.ru)}</div>${optsHtml(t.opts, 'row')}`; break;
+    case 'order': body = `<p class="q">Где правильный порядок слов?</p><div class="prompt">${esc(it.ru)}</div>${optsHtml(t.opts, 'de-opts')}`; break;
+    case 'numChoose': body = `<p class="q">Какое число ты слышишь?</p>${audioBtns(it.de, 1)}${optsHtml(t.opts, 'row nums')}`; autoplay = it.de; break;
+    case 'numType': body = `<p class="q">Послушай и напиши цифрами</p>${audioBtns(it.de, 1)}<input id="inp" class="inp" inputmode="numeric" autocomplete="off" placeholder="число"><button class="main" data-act="check">Проверить</button>`; autoplay = it.de; break;
+    case 'letter':
+      body = it.say === it.ex ? `<p class="q">Какие буквы в этом слове?</p>${audioBtns(it.say, 1)}${optsHtml(t.opts, 'row')}` : `<p class="q">Какую букву ты слышишь?</p>${audioBtns(it.say, 1)}${optsHtml(t.opts, 'row letters')}`;
+      autoplay = it.say; break;
+    case 'pair': body = `<p class="q">Какое слово ты слышишь?</p>${audioBtns(t.target, 1)}${optsHtml(t.opts, 'row')}`; autoplay = t.target; break;
+    case 'classify': body = `<p class="q">${esc(it.q)}</p>${audioBtns(it.de, 1)}<div class="de">${esc(it.de)}</div>${optsHtml(t.opts, t.opts.length > 2 && t.opts[0].length < 4 ? 'row' : '')}`; autoplay = it.de; break;
+    case 'spellChoose': body = `<p class="q">Какое слово сказали по буквам?</p>${audioBtns(spelled(it.de), 1)}${optsHtml(t.opts, 'de-opts')}`; autoplay = spelled(it.de); break;
+    case 'spellType': body = `<p class="q">Послушай по буквам и напиши</p>${audioBtns(spelled(it.de), 1)}<input id="inp" class="inp" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="слово"><button class="main" data-act="check">Проверить</button>`; autoplay = spelled(it.de); break;
+    case 'dialog': body = `<p class="q">Тебя спрашивают. Что ответить?</p>${audioBtns(it.q, 1)}${hintLevel(it.id) < 2 ? `<div class="de">${colorDe(it.q, it.id)}</div><div class="ru">${esc(it.qru)}</div>` : ''}${optsHtml(t.opts, 'de-opts')}`; autoplay = it.q; break;
+    case 'sub': case 'fam': case 'mybuild': body = pxHtml(t); break;
+    case 'shadow': case 'say': case 'dialogSay': body = speakHtml(it, t); if (t.type !== 'say') autoplay = t.type === 'dialogSay' ? it.q : sayOf(it); break;
+  }
+  render(`${header()}<div class="card">${body}</div><div id="fb"></div>`);
+  if (autoplay) setTimeout(() => speak(autoplay), 250);
+  const inp = $('#inp'); if (inp) inp.focus();
+}
+const spelled = w => w.split('').map(c => ({ ä: 'Ä', ö: 'Ö', ü: 'Ü', ß: 'Eszett' }[c.toLowerCase()] || c.toUpperCase())).join(', ');
+
+function batchRow(it) {
+  const tr = x => `<div class="tr">[${esc(x)}]</div>`;
+  switch (it.k) {
+    case 'L': return it.say === it.ex
+      ? { say: it.ex, cells: [`<b class="bl">${esc(it.ch)}</b>`, `${esc(it.ex)}${tr(it.hint)}`, esc(it.exru)] }
+      : { say: it.say + '. ' + it.ex, cells: [`<b class="bl">${esc(it.ch)}</b>`, `${esc(it.say)}${tr(it.hint)}`, `${esc(it.ex)}<div class="ru">${esc(it.exru)}</div>`] };
+    case 'N': return { say: it.de, cells: [`<b class="bl">${it.n}</b>`, `${esc(it.de)}${tr(translit(it.de))}`] };
+    case 'C': return { say: it.de, cells: [esc(it.de), `<b>${esc(it.ans)}</b>`] };
+    default: return { say: it.de, cells: [`${esc(it.de)}${tr(translit(it.de))}${it.pl ? `<div class="pl">мн. ч.: ${esc(it.pl)}</div>` : ''}`, esc(it.ru)] };
+  }
+}
+function batchHtml(t) {
+  const its = t.ids.map(id => ITEMS[id]); const rows = its.map(batchRow);
+  const q = its[0].k === 'C' ? `<p class="q">${esc(its[0].q)}</p>` : '';
+  return `${q}${t.firstOfTopic ? "" : `<p class="muted small">Нажми на строку — послушай.</p>`}<table class="tbl batch"><tbody>${rows.map(r => `<tr data-act="play" data-say="${esc(r.say)}">${r.cells.map(c => `<td>${c}</td>`).join('')}<td class="pi">🔊</td></tr>`).join('')}</tbody></table>
+  <div class="sayrow"><button class="ghost" data-act="play" data-say="${esc(rows.map(r => r.say).join('. '))}">▶ Все подряд</button><button class="ghost" data-act="slow" data-say="${esc(rows.map(r => r.say).join('. '))}">🐢 Медленно</button></div>`;
+}
+function introHtml(it, t) {
+  const tp = TOPICS.find(x => x.id === it.t);
+  const head = t.firstOfTopic ? `<div class="newtopic">Новая тема ✨<b>${esc(tp.title)}</b></div>${cardHtml(tp.card)}<hr>` : `<div class="label">Новое ✨${t.ids ? ' ' + t.ids.length + ' сразу' : ''}</div>`;
+  if (t.ids) return `${head}${batchHtml(t)}<button class="main" data-act="introok">Запомнил →</button>`;
+  let main = '';
+  switch (it.k) {
+    case 'G': main = `<div class="de gapline">${colorDe(it.de, it.id).replace('___', `<b class="hl ${isVerbTok(it.ans) ? 'cv' : ''}">${esc(it.ans)}</b>`)}</div>${audioBtns(sayOf(it))}<div class="ru">${esc(it.ru)}</div>${interBlock(fullDe(it), it.id, false)}${it.rule || (it.tags[0] && TAGS[it.tags[0]]) ? `<div class="rule">💡 ${esc(it.rule || TAGS[it.tags[0]].r)}</div>` : ''}`; break;
+    case 'N': main = `<div class="bignum">${it.n}</div><div class="de">${esc(it.de)}</div><div class="tr">[${esc(translit(it.de))}]</div>${audioBtns(it.de)}`; break;
+    case 'L': main = it.say === it.ex ? `<div class="bignum">${esc(it.ch)}</div><div class="tr">[${esc(it.hint)}]</div><div class="de">${esc(it.ex)}</div><div class="ru">${esc(it.exru)}</div>${audioBtns(it.ex)}` : `<div class="bignum">${esc(it.ch)}</div><div class="tr">[${esc(it.hint)}]</div>${audioBtns(it.say)}<div class="ex">${esc(it.ex)} <button class="mini" data-act="play" data-say="${esc(it.ex)}">🔊</button> — ${esc(it.exru)}</div>`; break;
+    case 'S': main = `<p class="q">Послушай разницу</p><div class="pairs"><button class="opt" data-act="play" data-say="${esc(it.a)}">🔊 ${esc(it.a)}</button><button class="opt" data-act="play" data-say="${esc(it.b)}">🔊 ${esc(it.b)}</button></div>`; break;
+    case 'C': main = `<div class="de">${esc(it.de)}</div>${audioBtns(it.de)}<div class="ru">${esc(it.q)} → <b>${esc(it.ans)}</b></div>`; break;
+    case 'SP': main = `<div class="de">${esc(it.de)}</div><div class="tr">${esc(spelled(it.de))}</div>${audioBtns(spelled(it.de))}`; break;
+    case 'D': main = `<div class="dlg"><div class="bubble">${audioBtns(it.q)}<b>${colorDe(it.q, it.id)}</b><div class="tr">[${esc(translit(it.q))}]</div><div class="ru">${esc(it.qru)}</div></div><div class="bubble me">${audioBtns(it.a)}<b>${colorDe(it.a, it.id)}</b><div class="tr">[${esc(translit(it.a))}]</div><div class="ru">${esc(it.aru)}</div></div></div>`; break;
+    default: main = `<div class="de big">${phraseKind(it) ? colorDe(it.de, it.id) : esc(it.de)}</div>${it.pl ? `<div class="pl">мн. ч.: ${esc(it.pl)}</div>` : ''}<div class="tr">[${esc(translit(it.de))}]</div>${audioBtns(it.de, 1)}<div class="ru big">${esc(it.ru)}</div>${phraseKind(it) ? interBlock(it.de, it.id, false) : ''}`;
+  }
+  return `${head}${main}<button class="main" data-act="introok">Запомнил →</button>`;
+}
+function cardHtml(c) {
+  if (!c) return '';
+  let h = (c.lines || []).map(l => `<div class="cline">${esc(l)}</div>`).join('');
+  if (c.table) h += tableHtml(c.table);
+  return `<div class="gcard">${h}</div>`;
+}
+function tableHtml(tb) {
+  const pron = tb.head[0] === '';
+  return `<table class="tbl"><thead><tr>${tb.head.map(x => `<th>${esc(x)}</th>`).join('')}</tr></thead><tbody>${tb.rows.map(r => {
+    const say = pron ? r.slice(1).filter(Boolean).map(x => r[0].split('/')[0].trim() + ' ' + x).join(', ') : r.filter(Boolean).join(', ');
+    return `<tr data-act="play" data-say="${esc(say)}">${r.map(x => `<td>${esc(x)}</td>`).join('')}</tr>`;
+  }).join('')}</tbody></table>`;
+}
+function speakHtml(it, t) {
+  const target = t.type === 'dialogSay' ? it.a : sayOf(it);
+  let top;
+  if (t.type === 'shadow') top = `<p class="q">Послушай и повтори вслух</p>${audioBtns(target, 1)}<div class="de">${it.k === 'L' && it.say !== it.ex ? esc(it.ch + ' — ' + it.say) : phraseKind(it) ? colorDe(target, it.id) : esc(target)}</div>${hintBlock(it.id, target, it.k === 'N' ? String(it.n) : it.k === 'L' ? '' : it.ru, it.k === 'L' ? { tr: it.hint } : null)}`;
+  else if (t.type === 'dialogSay') top = `<p class="q">Тебя спрашивают. Ответь вслух</p>${audioBtns(it.q, 1)}<div class="de">${colorDe(it.q, it.id)}</div><div class="ru">Ответ: ${esc(it.aru)}</div>`;
+  else top = `<p class="q">Скажи по-немецки вслух:</p><div class="prompt">${esc(it.k === 'N' ? it.n : it.ru)}</div>`;
+  const mic = SR ? `<button class="main" data-act="mic" id="mic">🎤 Сказать</button>` : '';
+  return `${top}${mic}<div class="sayrow"><button class="ghost" data-act="reveal">${t.type === 'shadow' ? 'Оценить себя' : 'Показать ответ'}</button>${navigator.mediaDevices && window.MediaRecorder ? `<button class="ghost" data-act="rec">🎙 Записать себя</button><button class="ghost" id="playrec" data-act="playrec" hidden>▶ Послушать себя</button>` : ''}</div><div id="selfgrade"></div>`;
+}
+function selfGrade(target) {
+  $('#selfgrade').innerHTML = `<div class="reveal"><div class="de">${esc(target)}</div>${audioBtns(target)}</div><p class="q">Как получилось?</p><div class="opts row3"><button class="opt" data-act="grade" data-g="2"><span class="k">1</span>Сказал верно</button><button class="opt" data-act="grade" data-g="1"><span class="k">2</span>Почти</button><button class="opt" data-act="grade" data-g="0"><span class="k">3</span>Не вспомнил</button></div>`;
+  speak(target);
+}
+
+/* ---------- проверка ответа ---------- */
+function answer(ok, quality, shown) {
+  if (ANSWERED) return; ANSWERED = true;
+  const t = TASK, it = ITEMS[t.id];
+  if (t.type !== 'intro') {
+    srsUpdate(t.id, t.skill, ok, quality);
+    tagUpdate(itemTags(it).filter(tg => tg !== 'art' || t.type === 'article' || it.k === 'G'), ok);
+    DOSE.res.push(ok ? 1 : 0); S.st.all++; if (ok) S.st.ok++;
+    DOSE.combo = ok ? DOSE.combo + 1 : 0;
+    if (!ok && DOSE.extra < 3) { DOSE.plan.push({ kind: 'repeat', id: t.id, skill: t.skill }); DOSE.extra++; }
+  }
+  save();
+  beep(ok ? 'ok' : 'bad');
+  document.querySelectorAll('[data-act=opt]').forEach(b => { b.disabled = true; if (b.dataset.v === t.ans) b.classList.add('good'); });
+  const target = t.type === 'dialog' || t.type === 'dialogSay' ? it.a : sayOf(it);
+  const ruLine = it.k === 'L' ? (it.ex + ' — ' + it.exru) : it.k === 'D' ? it.aru : it.k === 'N' ? String(it.n) : it.ru;
+  const showTarget = !['letter', 'pair', 'classify', 'numChoose', 'numType', 'spellChoose', 'spellType'].includes(t.type) ? target : (t.type === 'pair' ? t.target : t.type.startsWith('num') ? it.n + ' = ' + it.de : t.type === 'letter' ? (it.ch + (it.say !== it.ex ? ' (' + it.say + ')' : ' — ' + it.ex)) : t.type === 'classify' ? it.de + ' → ' + it.ans : it.de);
+  const phr = phraseKind(it) && showTarget === target;
+  const tags = itemTags(it); const rule = !ok ? (it.rule || (tags[0] && TAGS[tags[0]] && TAGS[tags[0]].r)) : '';
+  let msg = ok ? pick(PRAISE) : pick(SOFT);
+  if (ok && DOSE.combo > 0 && DOSE.combo % 5 === 0) msg = `🔥 ${DOSE.combo} подряд!`;
+  $('#fb').innerHTML = `<div class="fb ${ok ? 'ok' : 'soft'}"><div class="msg">${msg}</div>${shown !== false ? `<div class="fbde">${phr ? colorDe(showTarget, it.id) : esc(showTarget)} <button class="mini" data-act="play" data-say="${esc(t.type === 'pair' ? t.target : target)}">🔊</button></div><div class="fbru">${esc(ruLine)}</div>${phr ? interBlock(showTarget, it.id, ripe(it.id)) : ''}` : ''}${rule ? `<div class="rule">💡 ${esc(rule)}</div>` : ''}<button class="main" data-act="next" id="next">Дальше</button></div>`;
+  const cb = $('#combo'); if (cb) cb.textContent = DOSE.combo >= 3 ? '🔥' + DOSE.combo : '';
+  if (ok && !['say', 'shadow', 'dialogSay'].includes(t.type)) setTimeout(() => speak(t.type === 'pair' ? t.target : target), 150);
+  const n = $('#next'); if (n) n.focus({ preventScroll: true });
+  $('#fb').scrollIntoView({ behavior: 'smooth', block: 'end' });
+}
+function introDone() {
+  const t = TASK, it = ITEMS[t.id]; ANSWERED = true;
+  (t.ids || [t.id]).forEach(id => { const s0 = skillsOf(ITEMS[id])[0]; const o = ist(id); o.in = Date.now(); unlock(id, s0); o.s[s0][3] = Date.now(); });
+  if (t.firstOfTopic) { setTimeout(() => { confetti(); beep('win'); }, 50); }
+  nextTask();
+}
+function nextTask() { DOSE.idx++; save(); showTask(); }
+function finishDose() {
+  const n = DOSE.res.length, ok = DOSE.res.reduce((a, b) => a + b, 0);
+  const wasTag = DOSE.tagOnly;
+  const wasGood = goodPace();
+  if (!wasTag) { S.easy = n > 0 && (n - ok) / n > 0.5; if (n) { S.hist = (S.hist || []).concat([[ok, n]]).slice(-5); } }
+  const faster = !wasTag && !wasGood && goodPace() && !S.easy;
+  const t = todayStr(); if (!S.days.includes(t)) S.days.push(t); S.days = S.days.slice(-60);
+  S.st.doses++; S.dose = null; save();
+  const w = weekDots();
+  const fact = Math.random() < 0.45 ? pick(FACTS) : '';
+  screen = 'done';
+  render(`<div class="done"><div class="big">🎉</div><h2>Доза готова!</h2><div class="score">${ok} из ${n} верно</div>${w.html}
+  ${S.easy ? '<div class="muted center">Следующая доза будет полегче 🙂</div>' : faster ? '<div class="muted center">Отличный темп! Дальше будет больше нового 🚀</div>' : ''}
+  ${fact ? `<div class="fact">🇩🇪 <b>Факт о Германии:</b> ${esc(fact)}</div>` : ''}
+  <div class="two"><button class="main" data-act="again">Ещё одну</button><button class="main alt" data-act="enough">На сегодня хватит</button></div></div>`);
+  beep('win');
+}
+
+/* ---------- карта, слабые места, настройки ---------- */
+function mapScreen() {
+  screen = 'map';
+  let h = `<div class="top"><button class="x" data-act="home">←</button><h2>Карта курса</h2></div>`;
+  if (S.set.exam) { const d = Math.ceil((new Date(S.set.exam) - Date.now()) / DAY); h += `<div class="exam">До экзамена: <b>${d > 0 ? d : 0}</b> дн.</div>`; }
+  let lastLesson = 0;
+  TOPICS.forEach((t, i) => {
+    if (t.lesson !== lastLesson) { lastLesson = t.lesson; h += `<h3>Урок ${t.lesson}. ${esc(LESSONS[t.lesson].title)}</h3>`; }
+    let st = topicState(i); if (DEMO && (st === 'fog' || st === 'next')) st = 'cur';
+    if (st === 'fog') h += `<div class="topic fog">☁️ · · ·</div>`;
+    else if (st === 'next') h += `<div class="topic next">🔒 ${esc(t.title)}</div>`;
+    else h += `<button class="topic ${st}" data-act="topic" data-i="${i}">${st === 'done' ? '✅' : '▶️'} ${esc(t.title)}</button>`;
+  });
+  Object.entries(LESSONS).filter(([, l]) => l.soon).forEach(([n, l]) => { h += `<h3 class="fogh">Урок ${n}. ☁️</h3>`; });
+  h += `<button class="main alt" data-act="ref">📖 Таблицы</button>`;
+  render(`<div class="page">${h}</div>`);
+}
+function topicScreen(i) {
+  const t = TOPICS[i];
+  const rows = t.items.filter(introduced).map(id => { const it = ITEMS[id]; const say = it.k === 'S' ? it.a + ', ' + it.b : it.k === 'D' ? it.q + ' ' + it.a : it.k === 'SP' ? it.de : sayOf(it);
+    const de = it.k === 'D' ? it.q + ' — ' + it.a : it.k === 'L' ? it.ch + ' · ' + it.ex : it.k === 'N' ? it.n + ' · ' + it.de : it.k === 'C' ? it.de + ' → ' + it.ans : it.k === 'G' ? it.de.replace('___', it.ans) : it.de;
+    const ru = it.k === 'D' ? it.qru + ' — ' + it.aru : it.k === 'L' ? it.exru : it.k === 'N' ? '' : it.k === 'C' || it.k === 'S' || it.k === 'SP' ? '' : it.ru;
+    return `<button class="ref" data-act="play" data-say="${esc(say)}"><span>🔊</span><div><b>${phraseKind(it) ? colorDe(de, id) : esc(de)}</b>${it.pl ? `<i> · ${esc(it.pl)}</i>` : ''}<div class="muted">${esc(ru)}</div></div></button>`; }).join('');
+  render(`<div class="page"><div class="top"><button class="x" data-act="map">←</button><h2>${esc(t.title)}</h2></div>${DEMO ? `<button class="main" data-act="trytopic" data-i="${i}">▶ Попробовать эту тему</button>` : ''}${cardHtml(t.card)}${rows || '<p class="muted">Пока пусто.</p>'}</div>`);
+}
+function refScreen() {
+  const max = Math.max(1, ...TOPICS.filter((t, i) => topicState(i) !== 'fog' && topicState(i) !== 'next').map(t => t.lesson));
+  const list = REF.filter(r => r.lesson <= max).map(r => `<h3>${esc(r.title)}</h3>${tableHtml(r.table)}`).join('');
+  render(`<div class="page"><div class="top"><button class="x" data-act="map">←</button><h2>Таблицы</h2></div><p class="muted">Нажми на строку — послушай.</p>${list}</div>`);
+}
+function weakScreen() {
+  screen = 'weak';
+  const all = Object.entries(S.tags).filter(([t, x]) => TAGS[t] && x[1] > 0).sort((a, b) => b[1][0] - a[1][0]);
+  const rows = all.map(([t, x]) => { const has = candidates().some(o => itemTags(ITEMS[o.id]).includes(t));
+    return `<div class="wk"><div><b>${esc(TAGS[t].n)}</b><div class="meter"><i style="width:${Math.min(100, Math.round(x[0] * 100))}%"></i></div><div class="muted">${esc(TAGS[t].r)}</div></div>${has ? `<button class="mini go2" data-act="train" data-tag="${t}">Потренировать</button>` : ''}</div>`; }).join('');
+  render(`<div class="page"><div class="top"><button class="x" data-act="home">←</button><h2>Слабые места</h2></div>${rows || '<p class="muted center">Пока слабых мест нет. Так держать! 💪</p>'}</div>`);
+}
+function encodeProgress() { const json = JSON.stringify(Object.assign({}, S, { dose: null })); return btoa(unescape(encodeURIComponent(json))); }
+function settingsScreen(msg) {
+  screen = 'settings';
+  render(`<div class="page"><div class="top"><button class="x" data-act="home">←</button><h2>Настройки</h2></div>
+  ${msg ? `<div class="fb ok"><div class="msg">${esc(msg)}</div></div>` : ''}
+  <label class="set">Цель: дней в неделю<select id="goal">${[2, 3, 4, 5, 6, 7].map(n => `<option ${n === S.set.goal ? 'selected' : ''}>${n}</option>`).join('')}</select></label>
+  <label class="set">Скорость голоса<select id="rate"><option value="0.8" ${S.set.rate == 0.8 ? 'selected' : ''}>Чуть медленнее</option><option value="0.95" ${S.set.rate == 0.95 ? 'selected' : ''}>Обычная</option><option value="0.65" ${S.set.rate == 0.65 ? 'selected' : ''}>Медленно</option></select></label>
+  <label class="set">Дата экзамена (если есть)<input type="date" id="exam" value="${esc(S.set.exam)}"></label>
+  <h3>Перенос на другое устройство</h3>
+  <p class="muted">1. Здесь нажми «Скопировать код». 2. На другом устройстве открой Настройки, вставь код и нажми «Загрузить».</p>
+  <textarea id="code" readonly rows="3">${encodeProgress()}</textarea>
+  <button class="main" data-act="copy">Скопировать код</button>
+  <textarea id="paste" rows="3" placeholder="Вставь код сюда"></textarea>
+  <button class="main alt" data-act="import">Загрузить</button>
+  <h3>🧪 Режим просмотра</h3>
+  <p class="muted">Для проверки приложения: все темы открыты, на карте у каждой темы есть «Попробовать». Прогресс здесь отдельный, настоящий не трогается.</p>
+  ${DEMO ? `<button class="main" data-act="demooff">Выйти из режима просмотра</button><button class="ghost" data-act="demoreset" style="margin-top:8px">Обновить тестовые данные</button>` : `<button class="main alt" data-act="demoon">Включить режим просмотра</button>`}
+  <h3>Начать сначала</h3>
+  <button class="ghost" data-act="reset" id="reset">Стереть прогресс</button>
+  <p class="muted small">Версия ${APP_VERSION}. Учебник: Einfach gut! A1.1 (telc). Переводы, подсказки и правила составлены для приложения.</p></div>`);
+  $('#goal').onchange = e => { S.set.goal = +e.target.value; save(); };
+  $('#rate').onchange = e => { S.set.rate = +e.target.value; save(); speak('Guten Tag!'); };
+  $('#exam').onchange = e => { S.set.exam = e.target.value; save(); };
+}
+
+/* ---------- конфетти ---------- */
+function confetti() {
+  const c = document.createElement('canvas'); c.className = 'confetti'; document.body.appendChild(c);
+  const W = c.width = innerWidth, H = c.height = innerHeight, x = c.getContext('2d');
+  const cols = ['#ffb703', '#fb8500', '#219ebc', '#8ecae6', '#e63946', '#2a9d8f'];
+  const ps = Array.from({ length: 90 }, () => ({ x: W / 2 + (Math.random() - 0.5) * 80, y: H / 3, vx: (Math.random() - 0.5) * 9, vy: -Math.random() * 9 - 3, r: Math.random() * 6 + 3, c: pick(cols), a: Math.random() * 6 }));
+  let f = 0; (function step() { x.clearRect(0, 0, W, H); ps.forEach(p => { p.x += p.vx; p.y += p.vy; p.vy += 0.3; p.a += 0.2; x.fillStyle = p.c; x.save(); x.translate(p.x, p.y); x.rotate(p.a); x.fillRect(-p.r / 2, -p.r / 2, p.r, p.r * 0.6); x.restore(); }); if (++f < 90) requestAnimationFrame(step); else c.remove(); })();
+}
+
+/* ---------- от фразы к слову: перевод по словам, цвета, задания на разбор ---------- */
+const STRIP_RE = /^([„"«(¿¡]*)(.*?)([.,!?:;»"“)…]*)$/;
+function toks(de) {
+  return String(de).split(/\s+/).filter(Boolean).map(raw => { const m = raw.match(STRIP_RE); return { raw, pre: m[1], w: m[2], post: m[3] }; });
+}
+const isVerbTok = w => { const g = GL[String(w).toLowerCase()]; return !!g && g[1] === 'v'; };
+function subjOf(T) {
+  const lw = T.map(t => t.w.toLowerCase());
+  if (lw.includes('ich')) return 'ich';
+  if (lw.includes('du')) return 'du';
+  if (lw.includes('wir')) return 'wir';
+  for (let i = 0; i < T.length; i++) {
+    const w = T[i].w;
+    if (w === 'ihr' || (i === 0 && w === 'Ihr' && T[1] && isVerbTok(T[1].w))) return 'ihr';
+    if (w === 'Sie') { if (i > 0) return 'Sie'; return T[1] && /t$/.test(T[1].w) ? 'er' : 'Sie'; }
+    if (w === 'sie') return T[i - 1] && T[i - 1].w.toLowerCase() === 'sind' ? 'pl' : 'er';
+  }
+  if (lw.includes('sind')) return 'pl';
+  if (lw.includes('er') || lw.includes('es')) return 'er';
+  return T.length && isVerbTok(T[T.length - 1].w) && !isVerbTok(T[0].w) ? 'inf' : 'er';
+}
+// перевод одного слова в контексте фразы: { ru, t, note }
+function glossAt(T, i, id) {
+  const tk = T[i], w = tk.w, k = w.toLowerCase(), prev = T[i - 1] ? T[i - 1].w.toLowerCase() : '', next = T[i + 1] ? T[i + 1].w : '';
+  if (!w || w === '___' || w === '–' || w === '—') return { ru: '', t: '', note: '' };
+  const g0 = GL[k];
+  const ov = GLX[id] && GLX[id][k];
+  if (ov !== undefined) return { ru: ov, t: g0 ? g0[1] : '', note: g0 ? g0[2] || '' : '' };
+  if (/^\d+$/.test(w)) return { ru: w, t: '', note: 'число' };
+  if (k === 'morgen' && prev === 'guten') { const g = GL.morgen_; return { ru: g[0], t: '', note: g[2] }; }
+  if (k === 'das') {
+    const nk = next.toLowerCase();
+    if (!next || ['ist', 'sind', 'stimmt'].includes(nk) || ['ist', 'heißt'].includes(prev)) return { ru: 'это', t: '', note: 'das — это' };
+    return { ru: '(das)', t: 'a', note: 'das — артикль: средний род. Не переводится' };
+  }
+  if (k === 'sie') {
+    if (w === 'Sie' && (i > 0 || !(T[1] && /t$/.test(T[1].w)))) return { ru: 'Вы', t: '', note: 'Sie — Вы (вежливо, взрослому)' };
+    if (prev === 'sind') return { ru: 'они', t: '', note: 'sie — они' };
+    return { ru: 'она', t: '', note: 'sie — она' };
+  }
+  if (k === 'ihr') {
+    if (w === 'Ihr' && !(i === 0 && isVerbTok(next))) return { ru: 'Ваш', t: '', note: 'Ihr — Ваш (вежливо)' };
+    return { ru: 'вы', t: '', note: 'ihr — вы (несколько друзей)' };
+  }
+  if (k === 'frau') { const nt = GL[next.toLowerCase()]; return { ru: prev === 'meine' ? 'жена' : nt && nt[1] === 'n' ? 'госпожа' : 'женщина', t: '', note: g0[2] }; }
+  if (k === 'mann') return { ru: prev === 'mein' ? 'муж' : 'мужчина', t: '', note: g0[2] };
+  if (k === 'und' && (i === 0 || ['du', 'sie', 'ihnen', 'dir'].includes(next.toLowerCase()))) return { ru: 'а', t: '', note: 'und — и; в начале вопроса — «а»' };
+  if (k === 'meine' && PLURAL_NOUNS.includes(next.toLowerCase())) return { ru: 'мои', t: '', note: g0[2] };
+  if (!g0) return { ru: '', t: '', note: '' };
+  let ru = g0[0];
+  if (typeof ru === 'object') { const s = subjOf(T); ru = ru[s] || ru.er || ru.Sie || ru.wir || Object.values(ru)[0]; }
+  return { ru, t: g0[1] || '', note: g0[2] || '' };
+}
+const phraseKind = it => ['P', 'O', 'G', 'D'].includes(it.k) || (it.k === 'W' && /\s/.test(it.de.replace(/^(der|die|das) /, '')) && !/ – /.test(it.de));
+const clsOf = t => t === 'v' ? 'cv' : t === 'q' ? 'cq' : '';
+// фраза с цветом: глагол и вопросительное слово
+function colorDe(de, id) {
+  const T = toks(de);
+  return T.map((tk, i) => { const g = glossAt(T, i, id); const c = clsOf(g.t); return esc(tk.pre) + (c ? `<span class="${c}">${esc(tk.w)}</span>` : esc(tk.w)) + esc(tk.post); }).join(' ');
+}
+// перевод слово за словом; по тапу — значение и звук
+function interHtml(de, id) {
+  const T = toks(de);
+  return `<div class="inter">${T.map((tk, i) => { const g = glossAt(T, i, id); if (!tk.w) return ''; const c = clsOf(g.t);
+    return `<button class="iw" data-act="word" data-say="${esc(tk.w)}" data-note="${esc(g.note || (g.ru ? tk.w + ' — ' + g.ru : ''))}"><b class="${c}">${esc(tk.w)}</b><i>${esc(g.ru || '·')}</i></button>`; }).join('')}</div>
+  <div class="wnote" hidden></div><div class="legend"><span class="cv">глагол</span> · <span class="cq">вопрос</span> · нажми на слово</div>`;
+}
+function interBlock(de, id, open) {
+  return open ? `<div class="interwrap">${interHtml(de, id)}</div>` : `<button class="ghost wbw" data-act="inter">🔍 Слово за словом</button><div class="interwrap" hidden>${interHtml(de, id)}</div>`;
+}
+function wordClick(b) {
+  speak(b.dataset.say);
+  const wrap = b.closest('.interwrap'); if (!wrap) return; const n = wrap.querySelector('.wnote');
+  wrap.querySelectorAll('.iw.on').forEach(x => x.classList.remove('on')); b.classList.add('on');
+  if (n && b.dataset.note) { n.hidden = false; n.innerHTML = `💡 ${esc(b.dataset.note)}`; }
+}
+// фраза «созрела» для разбора: знакома с прошлых доз и закреплена
+function ripe(id) {
+  const o = S.it[id]; if (!o || !o.in || !ITEMS[id]) return false;
+  const start = DOSE && DOSE.started ? DOSE.started : Date.now();
+  return o.in < start && known(id);
+}
+const fullDe = it => it.k === 'G' ? it.de.replace('___', it.ans) : it.de;
+
+/* --- задания на разбор: замена детали, семья фраз, собери свою фразу --- */
+const PX_TYPES = new Set(['sub', 'fam', 'mybuild']);
+const pxDue = key => { const x = S.px && S.px[key]; return !x || x[1] <= Date.now(); };
+function famIndex() {
+  const idx = {};
+  for (const id of Object.keys(ITEMS)) {
+    const it = ITEMS[id]; if (!['P', 'O', 'G'].includes(it.k) || !ripe(id)) continue;
+    const de = fullDe(it); const T = toks(de); const seen = new Set();
+    T.forEach((tk, i) => {
+      const k = tk.w.toLowerCase(); if (!k || seen.has(k) || /^\d+$/.test(k)) return; seen.add(k);
+      const g = glossAt(T, i, id); if (!g.ru || g.t === 'a' || g.t === 'n' || /^\(/.test(g.ru)) return;
+      const key = k + '|' + g.ru; (idx[key] = idx[key] || []).push({ id, de, ru: it.ru, w: tk.w, g });
+    });
+  }
+  // одна фраза на «форму» в группе, без повторов текста
+  return Object.entries(idx).map(([key, arr]) => { const u = []; const s = new Set(); arr.forEach(x => { if (!s.has(x.de)) { s.add(x.de); u.push(x); } }); return [key, u]; }).filter(([, a]) => a.length >= 3);
+}
+function pxList() {
+  const out = [];
+  SUBS.forEach(s => { if (ITEMS[s.base] && ripe(s.base)) out.push({ k: 'sub', key: 'sub.' + s.id }); });
+  MYB.forEach(m => { if (m.needs.every(id => ITEMS[id] && ripe(id))) out.push({ k: 'my', key: 'my.' + m.id }); });
+  famIndex().forEach(([key]) => out.push({ k: 'fam', key: 'fam.' + key }));
+  return out;
+}
+const capFirst = s => s.charAt(0).toUpperCase() + s.slice(1);
+function makePx(key) {
+  const [kind, ...rest] = key.split('.'); const id = rest.join('.'); const reps = (S.px[key] || [0])[0];
+  if (kind === 'sub') {
+    const s = SUBS.find(x => x.id === id); if (!s) return null;
+    const st = s.steps[reps % s.steps.length]; const atStart = st[0].startsWith('___');
+    let opts = (st[3] || s.opts).slice(); if (atStart) opts = opts.map(capFirst);
+    opts = [...new Set(opts)]; if (!opts.includes(st[1])) opts.push(st[1]);
+    return { type: 'sub', key, base: s.base, de: st[0], ans: st[1], ru: st[2], opts: shuffle(opts), full: st[0].replace('___', st[1]), rule: s.r, stage: 0 };
+  }
+  if (kind === 'my') {
+    const m = MYB.find(x => x.id === id); if (!m) return null;
+    const ws = words(m.de); let tiles = shuffle(ws.concat(m.extra || []).map((w, i) => ({ w, i: i < ws.length ? i : 99 + i })));
+    return { type: 'mybuild', key, ru: m.ru, de: m.de, tiles, needs: m.needs };
+  }
+  if (kind === 'fam') {
+    const grp = famIndex().find(([k]) => k === id); if (!grp) return null;
+    const arr = shuffle(grp[1]).slice(0, 4); const word = arr[0].w; const g = arr[0].g;
+    const inAll = lw => arr.every(x => toks(x.de).some(t => t.w.toLowerCase() === lw));
+    const others = []; arr.forEach(x => { const T = toks(x.de); T.forEach((t, i) => { const lw = t.w.toLowerCase(); const g2 = glossAt(T, i, x.id);
+      if (t.w && lw !== word.toLowerCase() && !/^\d+$/.test(t.w) && g2.t !== 'n' && !inAll(lw) && !others.some(o => o.toLowerCase() === lw)) others.push(t.w); }); });
+    const opts1 = shuffle([word, ...shuffle(others).slice(0, 3)]);
+    const ruOf = v => typeof v[0] === 'string' ? v[0] : Object.values(v[0])[0];
+    const okv = v => v[1] !== 'n' && v[1] !== 'a' && ruOf(v) && ruOf(v) !== g.ru && !/^\(/.test(ruOf(v));
+    const same = [...new Set(Object.values(GL).filter(v => okv(v) && (v[1] === 'v') === (g.t === 'v')).map(ruOf))];
+    const opts2 = shuffle([g.ru, ...shuffle(same).slice(0, 3)]);
+    return { type: 'fam', key, word, phrases: arr.map(x => ({ id: x.id, de: x.de, ru: x.ru })), ans: word, opts: opts1, ans2: g.ru, opts2, note: g.note, gt: g.t, stage: 0 };
+  }
+  return null;
+}
+function choosePx(d) {
+  const list = pxList().filter(x => pxDue(x.key)); if (!list.length) return null;
+  const used = new Set(d.tasks.filter(t => t && t.key).map(t => t.key)); const lastK = (d.tasks.filter(t => t && t.key).slice(-1)[0] || {}).type;
+  let c = list.filter(x => !used.has(x.key));
+  const kOf = { sub: 'sub', my: 'mybuild', fam: 'fam' };
+  const fresh = c.filter(x => kOf[x.k] !== lastK); if (fresh.length) c = fresh;
+  if (!c.length) return null;
+  const unseen = c.filter(x => !S.px[x.key]); const pool = unseen.length && Math.random() < 0.6 ? unseen : c;
+  // все три вида по очереди
+  const kinds = [...new Set(pool.map(x => x.k))]; const kind = pick(kinds);
+  return makePx(pick(pool.filter(x => x.k === kind)).key);
+}
+function pxHtml(t) {
+  if (t.type === 'sub') {
+    const b = ITEMS[t.base]; const bde = fullDe(b);
+    return `<div class="label">Замена детали 🔁</div><p class="q">Ты знаешь:</p><div class="known">${audioBtns(bde)}<div class="fbde">${colorDe(bde, b.id)}</div><div class="fbru">${esc(b.ru)}</div></div>
+    <p class="q" style="margin-top:14px">Поменяй одну деталь:</p><div class="de">${colorDe(t.de).replace('___', '<span class="gapbox">___</span>')}</div><div class="ru">${esc(t.ru)}</div>${optsHtml(t.opts, 'row')}<div id="saybox"></div>`;
+  }
+  if (t.type === 'fam') return `<div class="label">Семья фраз 👪</div><p class="q">${t.stage ? `Что значит <b class="hl">${esc(t.word)}</b>?` : 'Какое слово есть во всех фразах?'}</p>${famPhrases(t)}${optsHtml(t.stage ? t.opts2 : t.opts, t.stage ? '' : 'row')}`;
+  if (t.type === 'mybuild') return `<div class="label">Собери свою фразу 🧩</div><div class="prompt">${esc(t.ru)}</div><div class="answer" id="ansline"></div><div class="tiles" id="tiles">${t.tiles.map((x, k) => `<button class="tile" data-act="tile" data-k="${k}">${esc(x.w)}</button>`).join('')}</div><button class="main" data-act="check" id="check" disabled>Проверить</button>`;
+  return '';
+}
+function famPhrases(t) {
+  return t.phrases.map(p => { let h = colorDe(p.de, p.id);
+    if (t.stage) { const re = new RegExp('(^|[ >])(' + t.word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')(?=[ <.,!?]|$)', 'i'); h = h.replace(re, '$1<mark class="hlw">$2</mark>'); }
+    return `<div class="famrow"><button class="mini" data-act="play" data-say="${esc(p.de)}">🔊</button><div><b>${h}</b><div class="muted">${esc(p.ru)}</div></div></div>`; }).join('');
+}
+function pxOpt(b) {
+  if (ANSWERED) return; const t = TASK; const v = b.dataset.v;
+  if (t.type === 'sub') {
+    if (t.stage) return;
+    document.querySelectorAll('[data-act=opt]').forEach(x => { x.disabled = true; if (x.dataset.v === t.ans) x.classList.add('good'); });
+    if (v !== t.ans) return pxFinish(false, 0);
+    t.stage = 1; beep('ok');
+    $('#saybox').innerHTML = `<div class="fb ok"><div class="msg">${pick(PRAISE)} А теперь скажи всю фразу вслух 🗣</div><div class="fbde">${colorDe(t.full)}</div><div class="fbru">${esc(t.ru)}</div>
+      ${SR ? `<button class="main" data-act="pxmic">🎤 Сказать</button>` : ''}<div class="sayrow"><button class="ghost" data-act="pxreveal">Оценить себя</button></div><div id="selfgrade"></div></div>`;
+    $('#saybox').scrollIntoView({ behavior: 'smooth', block: 'end' });
+    return;
+  }
+  if (t.type === 'fam') {
+    if (!t.stage) {
+      if (v !== t.ans) return pxFinish(false, 0);
+      t.stage = 1; beep('ok'); $('.card').innerHTML = pxHtml(t); return;
+    }
+    return pxFinish(v === t.ans2, 2);
+  }
+}
+function pxMic(b) {
+  if (ANSWERED) return; const t = TASK; b.textContent = '👂 Слушаю…'; b.disabled = true;
+  listen(alts => {
+    const s = similarity(alts, t.full, []); b.textContent = '🎤 Сказать'; b.disabled = false;
+    if (s >= 0.55) pxFinish(true, s >= 0.8 ? 2 : 1, alts[0]);
+    else { selfGrade(t.full); $('#selfgrade').insertAdjacentHTML('afterbegin', `<div class="heard">Услышал: «${esc(alts[0])}»</div><div class="muted">Сравни сам и оцени:</div>`); }
+  }, () => { b.textContent = '🎤 Не получилось. Оцени себя сам:'; selfGrade(t.full); });
+}
+function pxFinish(ok, quality, heard) {
+  if (ANSWERED) return; ANSWERED = true; const t = TASK; const now = Date.now();
+  S.px = S.px || {}; const x = S.px[t.key] || [0, 0];
+  if (ok) { x[0]++; x[1] = now + [1, 3, 7, 16, 35][Math.min(x[0] - 1, 4)] * DAY; } else x[1] = now;
+  S.px[t.key] = x;
+  DOSE.res.push(ok ? 1 : 0); S.st.all++; if (ok) S.st.ok++;
+  DOSE.combo = ok ? DOSE.combo + 1 : 0;
+  if (!ok && DOSE.extra < 3) { DOSE.plan.push({ kind: 'pxkey', key: t.key }); DOSE.extra++; }
+  save(); beep(ok ? 'ok' : 'bad');
+  document.querySelectorAll('[data-act=opt]').forEach(b => { b.disabled = true; if (b.dataset.v === (t.stage && t.type === 'fam' ? t.ans2 : t.ans)) b.classList.add('good'); });
+  let msg = ok ? pick(PRAISE) : pick(SOFT); if (ok && DOSE.combo > 0 && DOSE.combo % 5 === 0) msg = `🔥 ${DOSE.combo} подряд!`;
+  let de = '', ru = '', rule = '';
+  if (t.type === 'sub') { de = t.full; ru = t.ru; rule = ok ? '' : t.rule; }
+  if (t.type === 'mybuild') { de = t.de; ru = t.ru; rule = ok ? '' : 'Начни с того, кто действует, глагол — на втором месте.'; }
+  if (t.type === 'fam') { de = t.phrases[0].de; ru = t.phrases[0].ru; rule = `${t.word} = ${t.ans2}. ${t.note || ''}`; }
+  const box = $('#selfgrade'); if (box) box.innerHTML = '';
+  $('#fb').innerHTML = `<div class="fb ${ok ? 'ok' : 'soft'}"><div class="msg">${msg}</div>${heard ? `<div class="heard">Услышал: «${esc(heard)}»</div>` : ''}
+    <div class="fbde">${colorDe(de)} <button class="mini" data-act="play" data-say="${esc(de)}">🔊</button></div><div class="fbru">${esc(ru)}</div>
+    ${interBlock(de, '', true)}${rule ? `<div class="rule">💡 ${esc(rule)}</div>` : ''}<button class="main" data-act="next" id="next">Дальше</button></div>`;
+  const cb = $('#combo'); if (cb) cb.textContent = DOSE.combo >= 3 ? '🔥' + DOSE.combo : '';
+  if (ok) setTimeout(() => speak(de), 150);
+  const n = $('#next'); if (n) n.focus({ preventScroll: true });
+  $('#fb').scrollIntoView({ behavior: 'smooth', block: 'end' });
+}
+
+
+/* ---------- события ---------- */
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-act]'); if (!b) return;
+  const a = b.dataset.act;
+  switch (a) {
+    case 'go': startDose(); break;
+    case 'home': home(); break;
+    case 'map': mapScreen(); break;
+    case 'weak': weakScreen(); break;
+    case 'settings': settingsScreen(); break;
+    case 'ref': refScreen(); break;
+    case 'topic': topicScreen(+b.dataset.i); break;
+    case 'play': speak(b.dataset.say); break;
+    case 'slow': speak(b.dataset.say, true); break;
+    case 'peek': { const h = b.nextElementSibling; if (h) h.hidden = false; b.remove(); break; }
+    case 'introok': introDone(); break;
+    case 'demoon': setDemo(true); break;
+    case 'demooff': setDemo(false); break;
+    case 'demoreset': S = demoState(); save(); home(); break;
+    case 'trytopic': tryTopic(+b.dataset.i); break;
+    case 'next': nextTask(); break;
+    case 'opt': if (PX_TYPES.has(TASK.type)) pxOpt(b); else if (!ANSWERED) answer(b.dataset.v === TASK.ans, 2); break;
+    case 'word': wordClick(b); break;
+    case 'inter': { const w = b.nextElementSibling; if (w) w.hidden = false; b.remove(); break; }
+    case 'pxmic': pxMic(b); break;
+    case 'pxreveal': if (!ANSWERED) selfGrade(TASK.full); break;
+    case 'tile': tileClick(b); break;
+    case 'untile': untile(b); break;
+    case 'check': checkInput(); break;
+    case 'mic': micClick(b); break;
+    case 'reveal': if (!ANSWERED) { const it = ITEMS[TASK.id]; selfGrade(TASK.type === 'dialogSay' ? it.a : sayOf(it)); } break;
+    case 'grade': if (!ANSWERED) { const g = +b.dataset.g; if (PX_TYPES.has(TASK.type)) pxFinish(g > 0, g); else answer(g > 0, g, false); } break;
+    case 'rec': recToggle(b); break;
+    case 'playrec': playRec(); break;
+    case 'again': S.dose = null; startDose(); break;
+    case 'enough': home(); break;
+    case 'train': S.dose = null; startDose({ tag: b.dataset.tag }); break;
+    case 'copy': { const t = $('#code'); t.select(); try { navigator.clipboard.writeText(t.value).then(() => settingsScreen('Код скопирован ✓'), () => { document.execCommand('copy'); settingsScreen('Код скопирован ✓'); }); } catch (er) { try { document.execCommand('copy'); } catch (e2) { } settingsScreen('Код скопирован ✓'); } break; }
+    case 'import': {
+      try { const d = JSON.parse(decodeURIComponent(escape(atob($('#paste').value.trim())))); if (!d || !d.it) throw 0; S = Object.assign(freshState(), d, { dose: null }); save(); settingsScreen('Прогресс загружен ✓'); }
+      catch (er) { settingsScreen('Код не подошёл. Скопируй его целиком ещё раз.'); }
+      break;
+    }
+    case 'reset': if (b.dataset.sure) { S = freshState(); save(); home(); } else { b.dataset.sure = 1; b.textContent = 'Точно стереть? Нажми ещё раз'; } break;
+  }
+});
+function tileClick(b) {
+  if (ANSWERED) return; const k = +b.dataset.k; BUILT.push(k); b.disabled = true; b.classList.add('used');
+  const line = $('#ansline'); const nb = document.createElement('button'); nb.className = 'tile in'; nb.dataset.act = 'untile'; nb.dataset.k = k; nb.textContent = TASK.tiles[k].w; line.appendChild(nb);
+  const need = TASK.type === 'mybuild' ? words(TASK.de).length : TASK.tiles.length;
+  $('#check').disabled = BUILT.length !== need;
+  if (BUILT.length === need) $('#check').focus({ preventScroll: true });
+}
+function untile(b) {
+  if (ANSWERED) return; const k = +b.dataset.k; BUILT = BUILT.filter(x => x !== k); b.remove();
+  const t = document.querySelector(`#tiles [data-k="${k}"]`); if (t) { t.disabled = false; t.classList.remove('used'); }
+  $('#check').disabled = true;
+}
+function checkInput() {
+  if (ANSWERED) return; const t = TASK, it = ITEMS[t.id];
+  if (t.type === 'mybuild') {
+    if (BUILT.length !== words(t.de).length) return;
+    const got = BUILT.map(k => t.tiles[k].w).join(' ');
+    return pxFinish(norm(got) === norm(t.de), 2);
+  }
+  if (t.type === 'build' || t.type === 'listenBuild') {
+    if (BUILT.length !== t.tiles.length) return;
+    const got = BUILT.map(k => t.tiles[k].w).join(' ');
+    answer(norm(got) === norm(it.de), 2);
+  } else if (t.type === 'numType') { const v = ($('#inp').value || '').replace(/\DOSE/g, ''); answer(v === t.ans, 2); }
+  else if (t.type === 'spellType') { const v = ($('#inp').value || '').trim().toLowerCase(); answer(v === it.de.toLowerCase(), 2); }
+}
+function micClick(b) {
+  if (ANSWERED) return; const it = ITEMS[TASK.id]; const target = TASK.type === 'dialogSay' ? it.a : sayOf(it);
+  b.textContent = '👂 Слушаю…'; b.disabled = true;
+  listen(alts => {
+    const extra = it.k === 'N' ? [String(it.n)] : it.k === 'L' ? [it.ch] : [];
+    const s = similarity(alts, target, extra);
+    b.textContent = '🎤 Сказать'; b.disabled = false;
+    const heard = `<div class="heard">Услышал: «${esc(alts[0])}»</div>`;
+    if (s >= 0.8) { answer(true, 2); $('#fb .msg').insertAdjacentHTML('afterend', heard); }
+    else if (s >= 0.55) { answer(true, 1); $('#fb .msg').textContent = 'Почти! Хорошо 👍'; $('#fb .msg').insertAdjacentHTML('afterend', heard); }
+    else { $('#selfgrade').innerHTML = heard; selfGrade(target); $('#selfgrade').insertAdjacentHTML('afterbegin', heard + '<div class="muted">Сравни сам и оцени:</div>'); }
+  }, () => { b.textContent = '🎤 Не получилось. Оцени себя сам:'; selfGrade(target); });
+}
+document.addEventListener('keydown', e => {
+  if (e.target.tagName === 'TEXTAREA' || e.target.tagName === 'SELECT' || (e.target.tagName === 'INPUT' && e.key !== 'Enter')) return;
+  if (screen !== 'task') { if (e.key === 'Enter' && screen === 'home') { e.preventDefault(); startDose(); } return; }
+  if (e.key === ' ') { e.preventDefault(); const p = document.querySelector('[data-act=play]'); if (p) speak(p.dataset.say); return; }
+  if (/^[1-4]$/.test(e.key)) { const bs = [...document.querySelectorAll('[data-act=opt]:not([disabled]), [data-act=grade]')]; const b = bs[+e.key - 1]; if (b) b.click(); return; }
+  if (e.key === 'Enter') {
+    e.preventDefault();
+    const n = $('#next'); if (n) return n.click();
+    const io = document.querySelector('[data-act=introok]'); if (io) return io.click();
+    const c = $('#check'); if (c && !c.disabled) return c.click();
+  }
+});
+window.addEventListener('pagehide', save);
+
+load();
+home();
+if ('serviceWorker' in navigator && location.protocol.startsWith('http')) { try { navigator.serviceWorker.register('sw.js').catch(() => { }); } catch (e) { } }
+
+</script>
+</body>
+</html>
